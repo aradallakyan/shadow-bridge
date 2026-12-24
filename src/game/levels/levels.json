@@ -1,0 +1,11531 @@
+[
+  {
+    "id": "sb-001",
+    "name": "First Shadow",
+    "difficulty": "tutorial",
+    "grid": [
+      [
+        "X",
+        "X",
+        "P1",
+        "X",
+        "X"
+      ],
+      [
+        "S",
+        "F",
+        "V",
+        "F",
+        "G"
+      ]
+    ],
+    "sun": "north",
+    "tutorial": {
+      "enabled": true,
+      "message": "The void swallows anything that steps on it, but a pillar's shadow is solid ground. Roll right across the shadow to reach the golden tile."
+    },
+    "optimalMoves": 4,
+    "solution": "RRRR"
+  },
+  {
+    "id": "sb-002",
+    "name": "Turn the Sun",
+    "difficulty": "tutorial",
+    "grid": [
+      [
+        "X",
+        "X",
+        "P1",
+        "P1",
+        "X"
+      ],
+      [
+        "S",
+        "F",
+        "V",
+        "V",
+        "G"
+      ]
+    ],
+    "tutorial": {
+      "enabled": true,
+      "message": "The sun shines from the east, so the shadows fall west - away from the gaps. Press Q or E (or the sun buttons) to turn the sun. Each turn costs one move."
+    },
+    "optimalMoves": 5,
+    "solution": "RQRRR"
+  },
+  {
+    "id": "sb-003",
+    "name": "Long Shadow",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "S",
+        "F",
+        "P3",
+        "P1"
+      ],
+      [
+        "X",
+        "F",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "G",
+        "X"
+      ]
+    ],
+    "tutorial": {
+      "enabled": true,
+      "message": "Count the stone blocks: a pillar of three blocks throws a shadow three cells long. The single block beside it only reaches one cell."
+    },
+    "optimalMoves": 7,
+    "solution": "RDQRDDD"
+  },
+  {
+    "id": "sb-004",
+    "name": "Safe Ground",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "X",
+        "P1",
+        "X",
+        "X",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "S",
+        "V",
+        "F",
+        "F",
+        "V",
+        "F",
+        "G"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "P1",
+        "X",
+        "X"
+      ]
+    ],
+    "tutorial": {
+      "enabled": true,
+      "message": "Turning the sun while you stand on a shadow that vanishes is a long fall. Step onto solid floor before you turn."
+    },
+    "optimalMoves": 9,
+    "solution": "QRRREERRR"
+  },
+  {
+    "id": "sb-005",
+    "name": "Crossing",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "S",
+        "F",
+        "P2",
+        "X",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "F",
+        "V",
+        "X",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "V",
+        "V",
+        "G",
+        "P4"
+      ]
+    ],
+    "tutorial": {
+      "enabled": true,
+      "message": "Where two shadows cross, the ground stays solid while the sun turns from one to the other."
+    },
+    "optimalMoves": 9,
+    "solution": "RDQRDERRR"
+  },
+  {
+    "id": "sb-006",
+    "name": "Measure Twice",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "X",
+        "P2",
+        "X",
+        "P3",
+        "X"
+      ],
+      [
+        "S",
+        "V",
+        "F",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "V",
+        "X",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "V",
+        "X",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "G",
+        "F",
+        "F",
+        "X"
+      ]
+    ],
+    "tutorial": {
+      "enabled": true,
+      "message": "The nearest bridge is not always long enough. Measure the pillars before you commit."
+    },
+    "optimalMoves": 9,
+    "solution": "QRRRDDDLL"
+  },
+  {
+    "id": "sb-007",
+    "name": "Which Way to Turn",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "S",
+        "F",
+        "P2",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "F",
+        "V",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "V",
+        "V",
+        "P3"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "G",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "P3",
+        "X",
+        "X",
+        "X"
+      ]
+    ],
+    "tutorial": {
+      "enabled": true,
+      "message": "North to south is two turns. The ground under you must hold through the direction in between - Q and E are not the same."
+    },
+    "optimalMoves": 10,
+    "solution": "RDQRDEEDDR"
+  },
+  {
+    "id": "sb-008",
+    "name": "Over the Wall",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "X",
+        "X",
+        "P5",
+        "X",
+        "X"
+      ],
+      [
+        "S",
+        "F",
+        "V",
+        "F",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "W",
+        "F",
+        "X"
+      ],
+      [
+        "X",
+        "F",
+        "V",
+        "F",
+        "X"
+      ],
+      [
+        "X",
+        "F",
+        "W",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "F",
+        "V",
+        "G",
+        "X"
+      ]
+    ],
+    "tutorial": {
+      "enabled": true,
+      "message": "Walls block your way but never the light: a shadow runs straight over them and continues on the other side."
+    },
+    "optimalMoves": 12,
+    "solution": "RQRRDDLLDDRR"
+  },
+  {
+    "id": "sb-009",
+    "name": "Sundial",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "S",
+        "F",
+        "V",
+        "F",
+        "F"
+      ],
+      [
+        "F",
+        "X",
+        "V",
+        "X",
+        "F"
+      ],
+      [
+        "V",
+        "V",
+        "P2",
+        "V",
+        "V"
+      ],
+      [
+        "F",
+        "X",
+        "V",
+        "X",
+        "F"
+      ],
+      [
+        "F",
+        "F",
+        "V",
+        "F",
+        "G"
+      ]
+    ],
+    "optimalMoves": 9,
+    "solution": "DDDDRQRRR"
+  },
+  {
+    "id": "sb-010",
+    "name": "Lighthouse",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "X",
+        "X",
+        "P5",
+        "S",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "V",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "V",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "P3",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "V",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "V",
+        "V",
+        "V",
+        "P4"
+      ],
+      [
+        "X",
+        "X",
+        "P4",
+        "G",
+        "X",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "west",
+    "optimalMoves": 10,
+    "solution": "QDDLDDDQRD"
+  },
+  {
+    "id": "sb-017",
+    "name": "Sleeping Horizon",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "X",
+        "X",
+        "V",
+        "F"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "F",
+        "V",
+        "S"
+      ],
+      [
+        "X",
+        "V",
+        "P3",
+        "V"
+      ],
+      [
+        "G",
+        "V",
+        "P2",
+        "V"
+      ]
+    ],
+    "sun": "west",
+    "optimalMoves": 7,
+    "solution": "QLLQDDL"
+  },
+  {
+    "id": "sb-018",
+    "name": "Buried Quarry",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "X",
+        "X",
+        "P2",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "G",
+        "V",
+        "X",
+        "S"
+      ],
+      [
+        "X",
+        "P3",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "F",
+        "F",
+        "F",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "south",
+    "optimalMoves": 7,
+    "solution": "EDLLEUL"
+  },
+  {
+    "id": "sb-019",
+    "name": "Buried Stair",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "G",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "F",
+        "F",
+        "X"
+      ],
+      [
+        "P3",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "P3",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "S",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "south",
+    "optimalMoves": 7,
+    "solution": "EUUUQLU"
+  },
+  {
+    "id": "sb-020",
+    "name": "Seventh Ledge",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "X",
+        "V",
+        "G",
+        "F",
+        "X"
+      ],
+      [
+        "V",
+        "P3",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "P2",
+        "V",
+        "V",
+        "X"
+      ],
+      [
+        "S",
+        "V",
+        "F",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "west",
+    "optimalMoves": 7,
+    "solution": "ERRQUUU"
+  },
+  {
+    "id": "sb-021",
+    "name": "Dusty Detour",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "G",
+        "V",
+        "F",
+        "V",
+        "P3"
+      ],
+      [
+        "X",
+        "P2",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "P2",
+        "X",
+        "V",
+        "S"
+      ]
+    ],
+    "sun": "south",
+    "optimalMoves": 8,
+    "solution": "ELULUQLL"
+  },
+  {
+    "id": "sb-022",
+    "name": "Stolen Crossing",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "G",
+        "V",
+        "F",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "P3",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "P3",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "S",
+        "F"
+      ]
+    ],
+    "sun": "north",
+    "optimalMoves": 8,
+    "solution": "QUULUQLL"
+  },
+  {
+    "id": "sb-023",
+    "name": "Broken Horizon",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "X",
+        "G",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "F",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "P2",
+        "V",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "P3",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "F",
+        "V",
+        "S",
+        "X"
+      ]
+    ],
+    "sun": "south",
+    "optimalMoves": 8,
+    "solution": "EUUUQLUL"
+  },
+  {
+    "id": "sb-024",
+    "name": "Tilted Equinox",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "S",
+        "X",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "P3",
+        "P2",
+        "V",
+        "V",
+        "G"
+      ],
+      [
+        "V",
+        "V",
+        "F",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "P3",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "east",
+    "optimalMoves": 8,
+    "solution": "EDRRDERR"
+  },
+  {
+    "id": "sb-025",
+    "name": "Ancient Threshold",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "V",
+        "X",
+        "P3",
+        "X"
+      ],
+      [
+        "V",
+        "X",
+        "G",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "P3"
+      ],
+      [
+        "V",
+        "X",
+        "V",
+        "V"
+      ],
+      [
+        "P3",
+        "X",
+        "X",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "S",
+        "F"
+      ]
+    ],
+    "sun": "south",
+    "optimalMoves": 8,
+    "solution": "REUEULUU"
+  },
+  {
+    "id": "sb-026",
+    "name": "Distant Oasis",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "F",
+        "V",
+        "V",
+        "X",
+        "G"
+      ],
+      [
+        "V",
+        "P3",
+        "P2",
+        "P2",
+        "V"
+      ],
+      [
+        "S",
+        "V",
+        "V",
+        "V",
+        "F"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "V",
+        "X"
+      ]
+    ],
+    "sun": "west",
+    "optimalMoves": 8,
+    "solution": "ERRRRQUU"
+  },
+  {
+    "id": "sb-027",
+    "name": "Rising Equinox",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "G",
+        "V",
+        "V",
+        "F"
+      ],
+      [
+        "V",
+        "V",
+        "P2",
+        "V"
+      ],
+      [
+        "V",
+        "P2",
+        "P2",
+        "V"
+      ],
+      [
+        "X",
+        "F",
+        "V",
+        "S"
+      ]
+    ],
+    "sun": "south",
+    "optimalMoves": 8,
+    "solution": "EUUUQLLL"
+  },
+  {
+    "id": "sb-028",
+    "name": "Waning Detour",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "F",
+        "G",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "P3",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "P2",
+        "V",
+        "V",
+        "X"
+      ],
+      [
+        "F",
+        "V",
+        "S",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "east",
+    "optimalMoves": 8,
+    "solution": "QLLEUUUR"
+  },
+  {
+    "id": "sb-029",
+    "name": "Scarlet Horizon",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "X",
+        "X",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "S",
+        "V",
+        "V",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "P2",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "P3",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "V",
+        "G"
+      ]
+    ],
+    "sun": "west",
+    "optimalMoves": 8,
+    "solution": "QRRDERDD"
+  },
+  {
+    "id": "sb-030",
+    "name": "Narrow Arcade",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "X",
+        "X",
+        "X",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "G",
+        "V",
+        "P3",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "P3",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "V",
+        "S",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "V",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "east",
+    "optimalMoves": 8,
+    "solution": "QLLUELUL"
+  },
+  {
+    "id": "sb-031",
+    "name": "Forgotten Horizon",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "X",
+        "X",
+        "V",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "S",
+        "V",
+        "V",
+        "F",
+        "X"
+      ],
+      [
+        "X",
+        "V",
+        "P2",
+        "P2",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "P3",
+        "X",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "V",
+        "G",
+        "X"
+      ]
+    ],
+    "sun": "south",
+    "optimalMoves": 8,
+    "solution": "QDDRQDRR"
+  },
+  {
+    "id": "sb-032",
+    "name": "Sleeping Shrine",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "V",
+        "V",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "S",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "P3",
+        "V",
+        "V",
+        "V",
+        "X"
+      ],
+      [
+        "V",
+        "P3",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "F",
+        "X",
+        "G"
+      ]
+    ],
+    "sun": "east",
+    "optimalMoves": 8,
+    "solution": "EDERRDRD"
+  },
+  {
+    "id": "sb-033",
+    "name": "Stolen Watchtower",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "X",
+        "X",
+        "X",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "F",
+        "V",
+        "G"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "P3",
+        "X"
+      ],
+      [
+        "V",
+        "F",
+        "V",
+        "P3",
+        "X"
+      ],
+      [
+        "S",
+        "X",
+        "X",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "north",
+    "optimalMoves": 9,
+    "solution": "EUURRUERR"
+  },
+  {
+    "id": "sb-034",
+    "name": "Tilted Gnomon",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "X",
+        "X",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "P3"
+      ],
+      [
+        "X",
+        "X",
+        "S",
+        "F"
+      ],
+      [
+        "X",
+        "G",
+        "P3",
+        "V"
+      ],
+      [
+        "X",
+        "F",
+        "V",
+        "V"
+      ]
+    ],
+    "sun": "south",
+    "optimalMoves": 8,
+    "solution": "REDEDLLU"
+  },
+  {
+    "id": "sb-035",
+    "name": "Sleeping Threshold",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "X",
+        "X",
+        "P3",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "P3",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "F",
+        "G",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "S",
+        "F",
+        "V",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "F",
+        "X",
+        "X",
+        "X",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "south",
+    "optimalMoves": 8,
+    "solution": "REERUURR"
+  },
+  {
+    "id": "sb-036",
+    "name": "Slanting Oasis",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "X",
+        "X",
+        "F",
+        "G"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "P3"
+      ],
+      [
+        "F",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "F",
+        "S",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "west",
+    "optimalMoves": 9,
+    "solution": "LUEEURRUR"
+  },
+  {
+    "id": "sb-037",
+    "name": "Rising Halo",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "X",
+        "X",
+        "V",
+        "X"
+      ],
+      [
+        "G",
+        "X",
+        "V",
+        "X"
+      ],
+      [
+        "V",
+        "F",
+        "V",
+        "F"
+      ],
+      [
+        "P3",
+        "V",
+        "P3",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "S",
+        "F"
+      ]
+    ],
+    "sun": "south",
+    "optimalMoves": 9,
+    "solution": "REUUQLLLU"
+  },
+  {
+    "id": "sb-038",
+    "name": "Ashen Shrine",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "X",
+        "G",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "V",
+        "X",
+        "P3",
+        "X"
+      ],
+      [
+        "X",
+        "F",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "P2",
+        "V",
+        "X"
+      ],
+      [
+        "F",
+        "F",
+        "V",
+        "V",
+        "S"
+      ]
+    ],
+    "sun": "east",
+    "optimalMoves": 9,
+    "solution": "QLLLEUUUU"
+  },
+  {
+    "id": "sb-039",
+    "name": "Wandering Gnomon",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "V",
+        "F",
+        "G",
+        "X"
+      ],
+      [
+        "V",
+        "P2",
+        "X",
+        "X"
+      ],
+      [
+        "F",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "P3",
+        "V",
+        "S",
+        "V"
+      ]
+    ],
+    "sun": "north",
+    "optimalMoves": 9,
+    "solution": "LULEUEURR"
+  },
+  {
+    "id": "sb-040",
+    "name": "Leaning Gate",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "X",
+        "F",
+        "V",
+        "S"
+      ],
+      [
+        "V",
+        "P2",
+        "P2",
+        "V"
+      ],
+      [
+        "G",
+        "P2",
+        "V",
+        "V"
+      ],
+      [
+        "F",
+        "V",
+        "V",
+        "X"
+      ]
+    ],
+    "sun": "south",
+    "optimalMoves": 9,
+    "solution": "EDDLEDLLU"
+  },
+  {
+    "id": "sb-041",
+    "name": "Rising Courtyard",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "F",
+        "F",
+        "V",
+        "V",
+        "S",
+        "X"
+      ],
+      [
+        "V",
+        "X",
+        "V",
+        "P3",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "G",
+        "P3",
+        "P3",
+        "V",
+        "V"
+      ]
+    ],
+    "sun": "west",
+    "optimalMoves": 9,
+    "solution": "QLLLLQDDR"
+  },
+  {
+    "id": "sb-042",
+    "name": "Borrowed Dawn",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "G"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "V",
+        "P3"
+      ],
+      [
+        "X",
+        "X",
+        "F",
+        "V",
+        "X"
+      ],
+      [
+        "V",
+        "S",
+        "V",
+        "P3",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "F",
+        "V",
+        "X"
+      ]
+    ],
+    "sun": "south",
+    "optimalMoves": 9,
+    "solution": "QRUUREURU"
+  },
+  {
+    "id": "sb-043",
+    "name": "Secret Quarry",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "X",
+        "S"
+      ],
+      [
+        "V",
+        "V",
+        "P3",
+        "P2",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "P3",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "G",
+        "V",
+        "V",
+        "F",
+        "X"
+      ]
+    ],
+    "sun": "north",
+    "optimalMoves": 9,
+    "solution": "QDDLDELLL"
+  },
+  {
+    "id": "sb-044",
+    "name": "Buried Zenith",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "S",
+        "V",
+        "V",
+        "F",
+        "X"
+      ],
+      [
+        "F",
+        "X",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "P2",
+        "V",
+        "V",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "P3",
+        "V",
+        "G"
+      ]
+    ],
+    "sun": "east",
+    "optimalMoves": 9,
+    "solution": "ERRDDERDR"
+  },
+  {
+    "id": "sb-045",
+    "name": "Scarlet Umbra",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "X",
+        "V",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "F",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "S",
+        "P3",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "P3",
+        "X",
+        "P3",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "G",
+        "X"
+      ]
+    ],
+    "sun": "west",
+    "optimalMoves": 9,
+    "solution": "QURRDERDD"
+  },
+  {
+    "id": "sb-046",
+    "name": "Forgotten Dawn",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "V",
+        "F",
+        "V",
+        "X"
+      ],
+      [
+        "V",
+        "F",
+        "V",
+        "F"
+      ],
+      [
+        "S",
+        "X",
+        "P2",
+        "V"
+      ],
+      [
+        "P3",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "G"
+      ]
+    ],
+    "sun": "east",
+    "optimalMoves": 9,
+    "solution": "EURRREDDD"
+  },
+  {
+    "id": "sb-047",
+    "name": "Ancient Noon",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "X",
+        "X",
+        "V",
+        "V",
+        "G"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "V",
+        "F"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "P2",
+        "V"
+      ],
+      [
+        "S",
+        "V",
+        "P3",
+        "V",
+        "V"
+      ]
+    ],
+    "sun": "south",
+    "optimalMoves": 9,
+    "solution": "QRUREUURR"
+  },
+  {
+    "id": "sb-048",
+    "name": "Broken Plinth",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "X",
+        "X",
+        "X",
+        "V"
+      ],
+      [
+        "F",
+        "F",
+        "F",
+        "V"
+      ],
+      [
+        "F",
+        "X",
+        "X",
+        "G"
+      ],
+      [
+        "V",
+        "V",
+        "S",
+        "P3"
+      ]
+    ],
+    "sun": "north",
+    "optimalMoves": 10,
+    "solution": "ELLUURRERD"
+  },
+  {
+    "id": "sb-049",
+    "name": "Broken Umbra",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "V",
+        "P3",
+        "G",
+        "V"
+      ],
+      [
+        "F",
+        "F",
+        "V",
+        "X"
+      ],
+      [
+        "V",
+        "X",
+        "P2",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "P2",
+        "X"
+      ],
+      [
+        "X",
+        "F",
+        "S",
+        "X"
+      ]
+    ],
+    "sun": "north",
+    "optimalMoves": 10,
+    "solution": "LUELUURERU"
+  },
+  {
+    "id": "sb-050",
+    "name": "Forgotten Ziggurat",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "S",
+        "V",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "P2",
+        "V",
+        "P3",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "P2",
+        "V",
+        "V"
+      ],
+      [
+        "F",
+        "V",
+        "V",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "G",
+        "X"
+      ]
+    ],
+    "sun": "south",
+    "optimalMoves": 9,
+    "solution": "QDDRQDRRD"
+  },
+  {
+    "id": "sb-051",
+    "name": "Amber Ledge",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "F",
+        "V",
+        "F",
+        "F"
+      ],
+      [
+        "V",
+        "P2",
+        "V",
+        "V"
+      ],
+      [
+        "S",
+        "P2",
+        "V",
+        "X"
+      ],
+      [
+        "V",
+        "P3",
+        "V",
+        "G"
+      ]
+    ],
+    "sun": "east",
+    "optimalMoves": 10,
+    "solution": "UUERREDDDR"
+  },
+  {
+    "id": "sb-052",
+    "name": "Hollow Crossing",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "V",
+        "V",
+        "X",
+        "P3",
+        "S"
+      ],
+      [
+        "V",
+        "P3",
+        "P2",
+        "V",
+        "V"
+      ],
+      [
+        "F",
+        "V",
+        "V",
+        "F",
+        "X"
+      ],
+      [
+        "G",
+        "V",
+        "V",
+        "V",
+        "X"
+      ]
+    ],
+    "sun": "south",
+    "optimalMoves": 9,
+    "solution": "EDLDEDLLL"
+  },
+  {
+    "id": "sb-053",
+    "name": "Last Quarry",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "F",
+        "V",
+        "S",
+        "X"
+      ],
+      [
+        "V",
+        "P1",
+        "P2",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "P2",
+        "V"
+      ],
+      [
+        "X",
+        "F",
+        "V",
+        "F"
+      ],
+      [
+        "X",
+        "X",
+        "G",
+        "X"
+      ]
+    ],
+    "sun": "south",
+    "optimalMoves": 10,
+    "solution": "LLQDDRDQRD"
+  },
+  {
+    "id": "sb-054",
+    "name": "Forgotten Noon",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "V",
+        "S",
+        "F",
+        "F",
+        "F"
+      ],
+      [
+        "V",
+        "X",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "F",
+        "X",
+        "X"
+      ],
+      [
+        "P3",
+        "P2",
+        "V",
+        "V",
+        "G"
+      ]
+    ],
+    "sun": "west",
+    "optimalMoves": 10,
+    "solution": "QLDDRREDRR"
+  },
+  {
+    "id": "sb-055",
+    "name": "Stolen Quarry",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "X",
+        "X",
+        "P2",
+        "V",
+        "V",
+        "G"
+      ],
+      [
+        "P3",
+        "V",
+        "V",
+        "V",
+        "F",
+        "X"
+      ],
+      [
+        "V",
+        "F",
+        "V",
+        "F",
+        "X",
+        "X"
+      ],
+      [
+        "S",
+        "X",
+        "X",
+        "X",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "west",
+    "optimalMoves": 10,
+    "solution": "EURRUQRURR"
+  },
+  {
+    "id": "sb-056",
+    "name": "Hollow Vault",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "X",
+        "X",
+        "X",
+        "F",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "V",
+        "P3",
+        "G"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "P3",
+        "X",
+        "P3"
+      ],
+      [
+        "X",
+        "S",
+        "X",
+        "X",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "north",
+    "optimalMoves": 10,
+    "solution": "EURUREURRD"
+  },
+  {
+    "id": "sb-057",
+    "name": "Seventh Passage",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "X",
+        "V",
+        "S",
+        "F"
+      ],
+      [
+        "X",
+        "P3",
+        "P3",
+        "V"
+      ],
+      [
+        "X",
+        "P2",
+        "V",
+        "V"
+      ],
+      [
+        "F",
+        "V",
+        "V",
+        "X"
+      ],
+      [
+        "G",
+        "V",
+        "V",
+        "X"
+      ]
+    ],
+    "sun": "north",
+    "optimalMoves": 10,
+    "solution": "RQDDLEDDLL"
+  },
+  {
+    "id": "sb-058",
+    "name": "Distant Terrace",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "X",
+        "V",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "S",
+        "F",
+        "P2",
+        "V",
+        "G"
+      ],
+      [
+        "V",
+        "P3",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "F",
+        "V",
+        "V",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "east",
+    "optimalMoves": 10,
+    "solution": "DDQRRUQRUR"
+  },
+  {
+    "id": "sb-059",
+    "name": "Leaning Cloister",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "X",
+        "S",
+        "V",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "P3",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "V",
+        "P3",
+        "P2",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "G",
+        "V",
+        "F",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "X",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "south",
+    "optimalMoves": 10,
+    "solution": "RRDERDDELL"
+  },
+  {
+    "id": "sb-060",
+    "name": "Amber Watchtower",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "V",
+        "V",
+        "F",
+        "X",
+        "X"
+      ],
+      [
+        "P3",
+        "P3",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "P2",
+        "V",
+        "V",
+        "X",
+        "S"
+      ],
+      [
+        "V",
+        "V",
+        "X",
+        "X",
+        "F"
+      ],
+      [
+        "V",
+        "X",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "G",
+        "X",
+        "X",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "south",
+    "optimalMoves": 11,
+    "solution": "EULLDLEDLDD"
+  },
+  {
+    "id": "sb-061",
+    "name": "Sunken Dial",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "V",
+        "P3",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "G",
+        "V",
+        "V",
+        "X",
+        "F"
+      ],
+      [
+        "X",
+        "F",
+        "X",
+        "X",
+        "F"
+      ],
+      [
+        "X",
+        "P3",
+        "P3",
+        "S",
+        "V"
+      ]
+    ],
+    "sun": "south",
+    "optimalMoves": 11,
+    "solution": "ERUUULLQDLL"
+  },
+  {
+    "id": "sb-062",
+    "name": "Patient Umbra",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "X",
+        "X",
+        "X",
+        "F",
+        "V",
+        "S"
+      ],
+      [
+        "X",
+        "F",
+        "X",
+        "V",
+        "V",
+        "X"
+      ],
+      [
+        "F",
+        "V",
+        "V",
+        "V",
+        "P3",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "X",
+        "P3",
+        "X",
+        "X"
+      ],
+      [
+        "G",
+        "X",
+        "X",
+        "X",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "east",
+    "optimalMoves": 11,
+    "solution": "ELDLDQLLDLD"
+  },
+  {
+    "id": "sb-063",
+    "name": "Golden Ziggurat",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "V",
+        "S",
+        "F",
+        "F"
+      ],
+      [
+        "P3",
+        "V",
+        "X",
+        "V"
+      ],
+      [
+        "G",
+        "X",
+        "F",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "P3"
+      ]
+    ],
+    "sun": "west",
+    "optimalMoves": 11,
+    "solution": "RRDQDLQDLLU"
+  },
+  {
+    "id": "sb-064",
+    "name": "Gilded Threshold",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "G",
+        "V",
+        "V",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "F",
+        "V",
+        "V",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "P2",
+        "V",
+        "V",
+        "X",
+        "S"
+      ],
+      [
+        "V",
+        "P3",
+        "P3",
+        "V",
+        "V",
+        "V"
+      ]
+    ],
+    "sun": "south",
+    "optimalMoves": 11,
+    "solution": "EDLLULQUULL"
+  },
+  {
+    "id": "sb-065",
+    "name": "Ashen Stair",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "G",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "P3",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "P3",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "P3",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "F",
+        "X"
+      ],
+      [
+        "S",
+        "V",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "north",
+    "optimalMoves": 11,
+    "solution": "URRQUUULQUL"
+  },
+  {
+    "id": "sb-066",
+    "name": "Winding Ledge",
+    "difficulty": "easy",
+    "grid": [
+      [
+        "X",
+        "X",
+        "X",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "V",
+        "V",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "P3",
+        "V",
+        "S"
+      ],
+      [
+        "V",
+        "V",
+        "P3",
+        "V",
+        "F",
+        "V"
+      ],
+      [
+        "X",
+        "V",
+        "G",
+        "X",
+        "P3",
+        "V"
+      ]
+    ],
+    "sun": "west",
+    "optimalMoves": 11,
+    "solution": "LQULLDQLDDR"
+  },
+  {
+    "id": "sb-011",
+    "name": "Hourglass",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "P3",
+        "X",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "S",
+        "X",
+        "X",
+        "V",
+        "X",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "F",
+        "X",
+        "X",
+        "V",
+        "X",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "P4",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "P4"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "V",
+        "X",
+        "X",
+        "G",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "V",
+        "X",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "P2",
+        "X",
+        "X",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "west",
+    "optimalMoves": 11,
+    "solution": "DDRRREERRRD"
+  },
+  {
+    "id": "sb-012",
+    "name": "Zigzag",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "X",
+        "X",
+        "X",
+        "P3",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "S",
+        "V",
+        "V",
+        "V",
+        "P3",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "V",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "V",
+        "V",
+        "V",
+        "P3"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "X",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "X",
+        "G",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "X",
+        "P3",
+        "X"
+      ]
+    ],
+    "optimalMoves": 12,
+    "solution": "RRRQDDREREDD"
+  },
+  {
+    "id": "sb-013",
+    "name": "Twin Towers",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "X",
+        "X",
+        "P4",
+        "X",
+        "P4",
+        "X"
+      ],
+      [
+        "S",
+        "F",
+        "V",
+        "F",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "P1",
+        "V",
+        "V",
+        "P2"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "X",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "P3",
+        "V",
+        "V",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "G",
+        "X",
+        "X",
+        "X"
+      ]
+    ],
+    "optimalMoves": 14,
+    "solution": "RQRREDRQDDQLLD"
+  },
+  {
+    "id": "sb-067",
+    "name": "Twin Footpath",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "G"
+      ],
+      [
+        "V",
+        "P3",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "P3",
+        "X"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "V",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "P3",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "S",
+        "V",
+        "V",
+        "X"
+      ]
+    ],
+    "sun": "east",
+    "optimalMoves": 12,
+    "solution": "UQUUEREURERU"
+  },
+  {
+    "id": "sb-068",
+    "name": "Last Meridian",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "X",
+        "V",
+        "V",
+        "V",
+        "P4"
+      ],
+      [
+        "G",
+        "V",
+        "X",
+        "F",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "F",
+        "X",
+        "V"
+      ],
+      [
+        "X",
+        "P3",
+        "V",
+        "S",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "F",
+        "V"
+      ]
+    ],
+    "sun": "south",
+    "optimalMoves": 13,
+    "solution": "EREUULEULLEDL"
+  },
+  {
+    "id": "sb-069",
+    "name": "Humble Obelisk",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "X",
+        "X",
+        "X",
+        "S",
+        "F",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "V",
+        "P4"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "F",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "V",
+        "P4",
+        "G"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "F",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "X",
+        "V"
+      ]
+    ],
+    "sun": "north",
+    "optimalMoves": 13,
+    "solution": "REDEDLQDDQRRU"
+  },
+  {
+    "id": "sb-070",
+    "name": "Secret Obelisk",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "X",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "X",
+        "X",
+        "V",
+        "X"
+      ],
+      [
+        "P5",
+        "X",
+        "V",
+        "V",
+        "V",
+        "V",
+        "S"
+      ],
+      [
+        "F",
+        "V",
+        "V",
+        "F",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "P1",
+        "P3",
+        "V",
+        "V",
+        "P5",
+        "X"
+      ],
+      [
+        "G",
+        "X",
+        "X",
+        "X",
+        "X",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "east",
+    "optimalMoves": 13,
+    "solution": "ELELLDQLLLQDD"
+  },
+  {
+    "id": "sb-071",
+    "name": "Fading Colonnade",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "S",
+        "V",
+        "X",
+        "V",
+        "F",
+        "X"
+      ],
+      [
+        "F",
+        "V",
+        "X",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "P4",
+        "F",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "F",
+        "P3",
+        "X",
+        "G"
+      ],
+      [
+        "X",
+        "V",
+        "X",
+        "X",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "west",
+    "optimalMoves": 14,
+    "solution": "DEEDDRRUERERRD"
+  },
+  {
+    "id": "sb-072",
+    "name": "Ashen Meridian",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "X",
+        "V",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "V",
+        "X",
+        "X",
+        "G"
+      ],
+      [
+        "F",
+        "V",
+        "X",
+        "X",
+        "V"
+      ],
+      [
+        "V",
+        "P3",
+        "F",
+        "V",
+        "V"
+      ],
+      [
+        "S",
+        "V",
+        "V",
+        "V",
+        "P3"
+      ]
+    ],
+    "sun": "west",
+    "optimalMoves": 12,
+    "solution": "ERERUEERRQUU"
+  },
+  {
+    "id": "sb-073",
+    "name": "Shifting Gate",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "V",
+        "V",
+        "P4",
+        "X",
+        "X"
+      ],
+      [
+        "S",
+        "V",
+        "P3",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "F",
+        "X"
+      ],
+      [
+        "X",
+        "F",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "P4",
+        "V",
+        "V",
+        "G"
+      ]
+    ],
+    "sun": "north",
+    "optimalMoves": 12,
+    "solution": "EREDDEERDQRR"
+  },
+  {
+    "id": "sb-074",
+    "name": "Waning Dial",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "X",
+        "G",
+        "X",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "P4",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "F",
+        "F",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "P3",
+        "V",
+        "S",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "X",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "south",
+    "optimalMoves": 12,
+    "solution": "ELEUUEELUQLU"
+  },
+  {
+    "id": "sb-075",
+    "name": "Forgotten Obelisk",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "V",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "V",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "V",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "V",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "P3",
+        "V",
+        "V",
+        "V",
+        "V",
+        "G"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "F",
+        "P5",
+        "P5",
+        "X"
+      ],
+      [
+        "V",
+        "S",
+        "V",
+        "V",
+        "P4",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "west",
+    "optimalMoves": 12,
+    "solution": "EUERREEURQRR"
+  },
+  {
+    "id": "sb-076",
+    "name": "Burning Vigil",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "X",
+        "X",
+        "V",
+        "S",
+        "X",
+        "X"
+      ],
+      [
+        "G",
+        "X",
+        "P3",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "P4",
+        "X",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "V",
+        "F",
+        "F"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "V",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "east",
+    "optimalMoves": 16,
+    "solution": "EDERRDDLELLUELLU"
+  },
+  {
+    "id": "sb-077",
+    "name": "Scarlet Gnomon",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "S",
+        "V",
+        "V",
+        "P3",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "V",
+        "F"
+      ],
+      [
+        "X",
+        "F",
+        "F",
+        "V",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "P3",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "G"
+      ]
+    ],
+    "sun": "north",
+    "optimalMoves": 13,
+    "solution": "ERREDDEERDQRD"
+  },
+  {
+    "id": "sb-078",
+    "name": "Buried Noon",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "S",
+        "X",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "X",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "P3",
+        "P4"
+      ],
+      [
+        "P3",
+        "F",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "F",
+        "X",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "X",
+        "X",
+        "G",
+        "V"
+      ],
+      [
+        "V",
+        "X",
+        "X",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "west",
+    "optimalMoves": 13,
+    "solution": "QDDQRDEERREDD"
+  },
+  {
+    "id": "sb-079",
+    "name": "Buried Meridian",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "S",
+        "V",
+        "P4",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "P3",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "V",
+        "F",
+        "F",
+        "X"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "P4",
+        "V",
+        "V",
+        "G"
+      ]
+    ],
+    "sun": "north",
+    "optimalMoves": 13,
+    "solution": "ERDEDREEDDQRR"
+  },
+  {
+    "id": "sb-080",
+    "name": "Crooked Colonnade",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "X",
+        "X",
+        "S"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "P5",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "P4",
+        "V",
+        "V",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "V",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "V",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "F",
+        "V",
+        "V",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "G",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "P5"
+      ]
+    ],
+    "sun": "east",
+    "optimalMoves": 16,
+    "solution": "EDELDLLEDDDDLELL"
+  },
+  {
+    "id": "sb-081",
+    "name": "Fading Monolith",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "V",
+        "V",
+        "P4",
+        "V",
+        "P4",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "V",
+        "P3",
+        "X"
+      ],
+      [
+        "G",
+        "X",
+        "V",
+        "X",
+        "V",
+        "X"
+      ],
+      [
+        "V",
+        "F",
+        "V",
+        "X",
+        "V",
+        "S"
+      ],
+      [
+        "P4",
+        "X",
+        "V",
+        "V",
+        "V",
+        "X"
+      ]
+    ],
+    "sun": "east",
+    "optimalMoves": 13,
+    "solution": "QLDQLLEULEELU"
+  },
+  {
+    "id": "sb-082",
+    "name": "Winding Vault",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "X",
+        "S",
+        "V",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "P5",
+        "P5",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "F",
+        "V",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "P3",
+        "V",
+        "V",
+        "V",
+        "G"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "V",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "north",
+    "optimalMoves": 13,
+    "solution": "EDEDDEERRDQRR"
+  },
+  {
+    "id": "sb-083",
+    "name": "Weathered Monolith",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "S",
+        "V",
+        "P3",
+        "V",
+        "V"
+      ],
+      [
+        "P4",
+        "V",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "P2",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "F",
+        "X"
+      ],
+      [
+        "V",
+        "X",
+        "X",
+        "V",
+        "G"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "P1",
+        "V"
+      ]
+    ],
+    "sun": "east",
+    "optimalMoves": 13,
+    "solution": "REDERDEDREEDR"
+  },
+  {
+    "id": "sb-084",
+    "name": "Humble Ruin",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "X",
+        "X",
+        "X",
+        "V",
+        "V",
+        "V",
+        "P4"
+      ],
+      [
+        "P3",
+        "V",
+        "V",
+        "V",
+        "X",
+        "S",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "F",
+        "P3",
+        "X",
+        "P5",
+        "V"
+      ],
+      [
+        "X",
+        "G",
+        "X",
+        "X",
+        "X",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "X",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "X",
+        "V",
+        "X"
+      ]
+    ],
+    "sun": "south",
+    "optimalMoves": 13,
+    "solution": "UQLLEDELDEELD"
+  },
+  {
+    "id": "sb-085",
+    "name": "Weathered Temple",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "V",
+        "S",
+        "X",
+        "V",
+        "X"
+      ],
+      [
+        "V",
+        "X",
+        "F",
+        "V",
+        "F"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "P3",
+        "V"
+      ],
+      [
+        "P3",
+        "F",
+        "V",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "V",
+        "G"
+      ]
+    ],
+    "sun": "east",
+    "optimalMoves": 14,
+    "solution": "ELDDQRDEERREDR"
+  },
+  {
+    "id": "sb-086",
+    "name": "Twin Horizon",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "X",
+        "V",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "F",
+        "X",
+        "S"
+      ],
+      [
+        "P4",
+        "P3",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "G",
+        "X",
+        "F",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "X",
+        "V",
+        "P2"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "V",
+        "P3"
+      ]
+    ],
+    "sun": "east",
+    "optimalMoves": 14,
+    "solution": "EDELDEEDDLLQUU"
+  },
+  {
+    "id": "sb-087",
+    "name": "Quiet Gnomon",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "X",
+        "X",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "F",
+        "V",
+        "S",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "P3",
+        "V",
+        "X"
+      ],
+      [
+        "V",
+        "X",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "F",
+        "V",
+        "G",
+        "X"
+      ],
+      [
+        "P4",
+        "V",
+        "V",
+        "V",
+        "V"
+      ]
+    ],
+    "sun": "west",
+    "optimalMoves": 14,
+    "solution": "QLLQDLEDDREERR"
+  },
+  {
+    "id": "sb-088",
+    "name": "Borrowed Ziggurat",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "X",
+        "V",
+        "V",
+        "X",
+        "G"
+      ],
+      [
+        "F",
+        "P3",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "P3",
+        "V"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "V",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "P4",
+        "P3",
+        "X"
+      ],
+      [
+        "S",
+        "X",
+        "X",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "north",
+    "optimalMoves": 14,
+    "solution": "EURQUUEREURERU"
+  },
+  {
+    "id": "sb-089",
+    "name": "Last Horizon",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "X",
+        "V",
+        "X",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "S",
+        "V",
+        "V",
+        "P3",
+        "V",
+        "G"
+      ],
+      [
+        "V",
+        "P4",
+        "P3",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "F",
+        "V",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "P4",
+        "V",
+        "X",
+        "V",
+        "V",
+        "X"
+      ]
+    ],
+    "sun": "north",
+    "optimalMoves": 14,
+    "solution": "EDEDREERRUQRUR"
+  },
+  {
+    "id": "sb-090",
+    "name": "Winding Gnomon",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "X",
+        "G",
+        "V",
+        "V",
+        "P5",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "V",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "X",
+        "X",
+        "V",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "F",
+        "V",
+        "V",
+        "V",
+        "V",
+        "P4"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "V",
+        "X",
+        "V"
+      ],
+      [
+        "P4",
+        "X",
+        "X",
+        "P5",
+        "V",
+        "S",
+        "V"
+      ]
+    ],
+    "sun": "south",
+    "optimalMoves": 14,
+    "solution": "ELEUUELEUUUQLL"
+  },
+  {
+    "id": "sb-091",
+    "name": "Humble Plinth",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "X",
+        "G",
+        "V",
+        "X",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "P4",
+        "V",
+        "X",
+        "V",
+        "V",
+        "S",
+        "X"
+      ],
+      [
+        "V",
+        "F",
+        "P3",
+        "V",
+        "X",
+        "V",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "F",
+        "P4",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "X",
+        "V",
+        "X",
+        "X",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "south",
+    "optimalMoves": 14,
+    "solution": "LELDDELELUEEUU"
+  },
+  {
+    "id": "sb-092",
+    "name": "Silent Umbra",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "G",
+        "X",
+        "X",
+        "V",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "F",
+        "V",
+        "X"
+      ],
+      [
+        "V",
+        "P2",
+        "V",
+        "X",
+        "P4"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "P3",
+        "X"
+      ],
+      [
+        "P3",
+        "V",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "V",
+        "S"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "V",
+        "X"
+      ]
+    ],
+    "sun": "east",
+    "optimalMoves": 14,
+    "solution": "QULQLLEUELUEUU"
+  },
+  {
+    "id": "sb-093",
+    "name": "Hollow Umbra",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "X",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "X",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "P4",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "F",
+        "V",
+        "P3",
+        "G"
+      ],
+      [
+        "S",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "P5"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "X",
+        "V",
+        "V"
+      ]
+    ],
+    "sun": "west",
+    "optimalMoves": 14,
+    "solution": "ERERUREEURRQRD"
+  },
+  {
+    "id": "sb-094",
+    "name": "Amber Well",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "X",
+        "S",
+        "X",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "P4",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "X",
+        "P3",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "F",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "P4",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "P5",
+        "G",
+        "V",
+        "V",
+        "V"
+      ]
+    ],
+    "sun": "north",
+    "optimalMoves": 14,
+    "solution": "EDDEDRREEDDQDL"
+  },
+  {
+    "id": "sb-095",
+    "name": "Restless Pilgrim",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "P5"
+      ],
+      [
+        "G",
+        "X",
+        "X",
+        "X",
+        "V",
+        "F"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "F",
+        "V"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "V",
+        "P3",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "F",
+        "V",
+        "S"
+      ]
+    ],
+    "sun": "south",
+    "optimalMoves": 15,
+    "solution": "EUEUUEELUQLLLLD"
+  },
+  {
+    "id": "sb-096",
+    "name": "Hollow Mirage",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "G",
+        "P4",
+        "V",
+        "V",
+        "F",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "F",
+        "X",
+        "V",
+        "P5"
+      ],
+      [
+        "X",
+        "V",
+        "X",
+        "X",
+        "F",
+        "V"
+      ],
+      [
+        "X",
+        "V",
+        "X",
+        "X",
+        "X",
+        "S"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "P4",
+        "V",
+        "V"
+      ]
+    ],
+    "sun": "north",
+    "optimalMoves": 15,
+    "solution": "ULEUUELELDELELU"
+  },
+  {
+    "id": "sb-097",
+    "name": "Crooked Umbra",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "X",
+        "X",
+        "S"
+      ],
+      [
+        "V",
+        "P5",
+        "P4",
+        "V",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "G",
+        "V",
+        "V",
+        "X",
+        "F",
+        "X",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "V",
+        "V",
+        "V",
+        "P4"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "X",
+        "F",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "X",
+        "X",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "east",
+    "optimalMoves": 15,
+    "solution": "EDELLDEEDLLQULL"
+  },
+  {
+    "id": "sb-098",
+    "name": "Burning Gate",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "V",
+        "V",
+        "P4",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "F",
+        "F",
+        "V",
+        "X",
+        "S"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "V",
+        "X",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "V",
+        "X",
+        "V"
+      ],
+      [
+        "G",
+        "V",
+        "V",
+        "P4",
+        "X",
+        "P4"
+      ]
+    ],
+    "sun": "south",
+    "optimalMoves": 15,
+    "solution": "UELLQDLEEDDDELL"
+  },
+  {
+    "id": "sb-099",
+    "name": "Waning Passage",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "V",
+        "P5",
+        "X",
+        "X"
+      ],
+      [
+        "G",
+        "V",
+        "F",
+        "V"
+      ],
+      [
+        "X",
+        "V",
+        "X",
+        "V"
+      ],
+      [
+        "X",
+        "F",
+        "X",
+        "V"
+      ],
+      [
+        "S",
+        "X",
+        "F",
+        "V"
+      ],
+      [
+        "F",
+        "V",
+        "V",
+        "P4"
+      ]
+    ],
+    "sun": "west",
+    "optimalMoves": 16,
+    "solution": "DERERUERUUULEELL"
+  },
+  {
+    "id": "sb-100",
+    "name": "Restless Causeway",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "G",
+        "V",
+        "X",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "V",
+        "P4",
+        "V"
+      ],
+      [
+        "X",
+        "P4",
+        "V",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "V",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "P4",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "P4",
+        "V",
+        "F"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "S",
+        "X"
+      ]
+    ],
+    "sun": "west",
+    "optimalMoves": 15,
+    "solution": "UUEUUQLQUQLLEUL"
+  },
+  {
+    "id": "sb-101",
+    "name": "Hidden Zenith",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "V",
+        "X",
+        "V",
+        "V",
+        "V",
+        "P5"
+      ],
+      [
+        "F",
+        "S",
+        "V",
+        "X",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "P3",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "P3",
+        "V",
+        "P4",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "G",
+        "V"
+      ]
+    ],
+    "sun": "east",
+    "optimalMoves": 15,
+    "solution": "ERUQRREDDERDEDL"
+  },
+  {
+    "id": "sb-102",
+    "name": "Broken Shrine",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "X",
+        "S"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "X",
+        "V"
+      ],
+      [
+        "P5",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "X",
+        "F",
+        "X",
+        "X",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "F",
+        "V",
+        "P5"
+      ],
+      [
+        "V",
+        "X",
+        "X",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "G",
+        "X",
+        "X",
+        "X",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "east",
+    "optimalMoves": 16,
+    "solution": "EDDELLLDEEDLLQDD"
+  },
+  {
+    "id": "sb-103",
+    "name": "Forgotten Causeway",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "X",
+        "X",
+        "X",
+        "G",
+        "F",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "X",
+        "V"
+      ],
+      [
+        "P5",
+        "V",
+        "V",
+        "F",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "P5"
+      ],
+      [
+        "S",
+        "X",
+        "X",
+        "X",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "west",
+    "optimalMoves": 16,
+    "solution": "EUERRRUEERRQUULL"
+  },
+  {
+    "id": "sb-104",
+    "name": "Dusty Well",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "X",
+        "X",
+        "X",
+        "F",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "S",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "V"
+      ],
+      [
+        "P4",
+        "V",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "F",
+        "P4"
+      ],
+      [
+        "V",
+        "X",
+        "V",
+        "V",
+        "P4"
+      ],
+      [
+        "V",
+        "G",
+        "X",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "west",
+    "optimalMoves": 16,
+    "solution": "QRDDELDEELLLDQDR"
+  },
+  {
+    "id": "sb-105",
+    "name": "Silent Causeway",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "F",
+        "V",
+        "F",
+        "X",
+        "X"
+      ],
+      [
+        "G",
+        "P3",
+        "V",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "V",
+        "X"
+      ],
+      [
+        "V",
+        "P3",
+        "F",
+        "V",
+        "V"
+      ],
+      [
+        "S",
+        "V",
+        "V",
+        "P3",
+        "X"
+      ]
+    ],
+    "sun": "west",
+    "optimalMoves": 16,
+    "solution": "ERERUERUUELUQLLD"
+  },
+  {
+    "id": "sb-106",
+    "name": "Tilted Dawn",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "X",
+        "X",
+        "X",
+        "V",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "V",
+        "X",
+        "G",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "P3",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "S",
+        "X",
+        "V",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "P4",
+        "V",
+        "P3",
+        "V",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "V",
+        "P4",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "north",
+    "optimalMoves": 15,
+    "solution": "EDDRRQUQRQUUERU"
+  },
+  {
+    "id": "sb-107",
+    "name": "Dusty Threshold",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "X",
+        "V",
+        "X",
+        "X",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "G",
+        "V",
+        "V",
+        "V",
+        "P5",
+        "X",
+        "P5"
+      ],
+      [
+        "X",
+        "X",
+        "F",
+        "X",
+        "V",
+        "X",
+        "S"
+      ],
+      [
+        "X",
+        "P5",
+        "V",
+        "V",
+        "V",
+        "X",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "V",
+        "F",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "V",
+        "X",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "V",
+        "X",
+        "V"
+      ]
+    ],
+    "sun": "south",
+    "optimalMoves": 16,
+    "solution": "EDEDLLUQLLUEEULL"
+  },
+  {
+    "id": "sb-108",
+    "name": "Shifting Monolith",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "X",
+        "X",
+        "X",
+        "S",
+        "V"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "V",
+        "P3"
+      ],
+      [
+        "X",
+        "V",
+        "X",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "V",
+        "X",
+        "F",
+        "V"
+      ],
+      [
+        "G",
+        "V",
+        "F",
+        "P3",
+        "V"
+      ],
+      [
+        "X",
+        "P3",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "P5",
+        "X"
+      ]
+    ],
+    "sun": "east",
+    "optimalMoves": 16,
+    "solution": "DEDDEERDQDLLUQLL"
+  },
+  {
+    "id": "sb-109",
+    "name": "Leaning Noon",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "X",
+        "X",
+        "X",
+        "V",
+        "X",
+        "X",
+        "S"
+      ],
+      [
+        "X",
+        "P5",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "P3",
+        "V",
+        "X",
+        "V"
+      ],
+      [
+        "G",
+        "V",
+        "X",
+        "V",
+        "F",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "V",
+        "V",
+        "X",
+        "P5"
+      ]
+    ],
+    "sun": "east",
+    "optimalMoves": 16,
+    "solution": "EDELLDDELDELLQUL"
+  },
+  {
+    "id": "sb-110",
+    "name": "Sleeping Stair",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "G",
+        "X"
+      ],
+      [
+        "X",
+        "P4",
+        "V",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "X",
+        "X",
+        "V"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "X",
+        "X",
+        "V"
+      ],
+      [
+        "V",
+        "P4",
+        "P3",
+        "F",
+        "V",
+        "V"
+      ],
+      [
+        "S",
+        "V",
+        "V",
+        "V",
+        "V",
+        "P4"
+      ]
+    ],
+    "sun": "north",
+    "optimalMoves": 16,
+    "solution": "RRERUEERRQUUUELU"
+  },
+  {
+    "id": "sb-111",
+    "name": "Ashen Colonnade",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "X",
+        "P4",
+        "X",
+        "V",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "V",
+        "V",
+        "P3",
+        "G"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "V",
+        "V",
+        "X",
+        "P4"
+      ],
+      [
+        "X",
+        "X",
+        "F",
+        "X",
+        "F",
+        "V",
+        "V"
+      ],
+      [
+        "S",
+        "V",
+        "V",
+        "P4",
+        "X",
+        "V",
+        "X"
+      ]
+    ],
+    "sun": "west",
+    "optimalMoves": 16,
+    "solution": "ERERUUUREUERRQRD"
+  },
+  {
+    "id": "sb-112",
+    "name": "Crooked Oasis",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "V",
+        "V",
+        "X",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "F",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "P3",
+        "V",
+        "V",
+        "V",
+        "G"
+      ],
+      [
+        "V",
+        "V",
+        "X",
+        "P3",
+        "V",
+        "V"
+      ],
+      [
+        "P5",
+        "V",
+        "S",
+        "V",
+        "X",
+        "V"
+      ]
+    ],
+    "sun": "south",
+    "optimalMoves": 16,
+    "solution": "ELEUELUEURRRDERR"
+  },
+  {
+    "id": "sb-113",
+    "name": "Secret Causeway",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "V",
+        "V",
+        "V",
+        "V",
+        "P4"
+      ],
+      [
+        "V",
+        "P3",
+        "F",
+        "V",
+        "V"
+      ],
+      [
+        "F",
+        "S",
+        "X",
+        "X",
+        "V"
+      ],
+      [
+        "X",
+        "V",
+        "X",
+        "X",
+        "V"
+      ],
+      [
+        "X",
+        "V",
+        "X",
+        "G",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "F"
+      ]
+    ],
+    "sun": "west",
+    "optimalMoves": 17,
+    "solution": "LEEUURRDEERREDDDL"
+  },
+  {
+    "id": "sb-114",
+    "name": "Seventh Noon",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "S",
+        "X",
+        "X",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "X",
+        "X",
+        "X",
+        "F",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "P5"
+      ],
+      [
+        "V",
+        "X",
+        "F",
+        "X",
+        "X",
+        "G"
+      ],
+      [
+        "X",
+        "X",
+        "F",
+        "X",
+        "X",
+        "V"
+      ],
+      [
+        "P5",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V"
+      ]
+    ],
+    "sun": "east",
+    "optimalMoves": 17,
+    "solution": "EDDQRRDDEEDRRREUU"
+  },
+  {
+    "id": "sb-115",
+    "name": "Borrowed Shrine",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "S",
+        "V",
+        "P5",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "F",
+        "X",
+        "G"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "F",
+        "V",
+        "F",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "P5",
+        "V",
+        "V",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "north",
+    "optimalMoves": 17,
+    "solution": "EREDDDEERUURQURRD"
+  },
+  {
+    "id": "sb-116",
+    "name": "Slanting Quarry",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "G",
+        "X",
+        "X",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "P5"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "V",
+        "X",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "V",
+        "F",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "X",
+        "X",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "P4",
+        "P5",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "F",
+        "S",
+        "X"
+      ]
+    ],
+    "sun": "south",
+    "optimalMoves": 17,
+    "solution": "EUREUULEELUULQLLU"
+  },
+  {
+    "id": "sb-117",
+    "name": "Twin Pilgrim",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "P4",
+        "F",
+        "V",
+        "V",
+        "V",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "X",
+        "P3",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "X",
+        "X",
+        "X",
+        "X",
+        "S"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "V",
+        "X",
+        "P5"
+      ],
+      [
+        "X",
+        "G",
+        "X",
+        "V",
+        "F",
+        "V"
+      ]
+    ],
+    "sun": "south",
+    "optimalMoves": 17,
+    "solution": "UELULLLEEDLQDDERD"
+  },
+  {
+    "id": "sb-118",
+    "name": "Velvet Gate",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "S",
+        "V",
+        "V",
+        "P5",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "P4",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "P3",
+        "V",
+        "F"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "V",
+        "X"
+      ],
+      [
+        "G",
+        "V",
+        "V",
+        "P5",
+        "X"
+      ]
+    ],
+    "sun": "north",
+    "optimalMoves": 17,
+    "solution": "ERREDRDDEEDDLDELL"
+  },
+  {
+    "id": "sb-119",
+    "name": "Ancient Cloister",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "V",
+        "F",
+        "V",
+        "X",
+        "S"
+      ],
+      [
+        "V",
+        "X",
+        "G",
+        "X",
+        "F"
+      ],
+      [
+        "V",
+        "V",
+        "P2",
+        "V",
+        "V"
+      ],
+      [
+        "P4",
+        "F",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "F",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "east",
+    "optimalMoves": 18,
+    "solution": "DEEDDLLLEEULEUURRD"
+  },
+  {
+    "id": "sb-120",
+    "name": "Waning Oasis",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "X",
+        "X",
+        "V",
+        "G",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "P5",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "V",
+        "F"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "F",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "X",
+        "S"
+      ],
+      [
+        "V",
+        "F",
+        "V",
+        "P3",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "V",
+        "F"
+      ]
+    ],
+    "sun": "south",
+    "optimalMoves": 18,
+    "solution": "EDDELLUUUREEUREULU"
+  },
+  {
+    "id": "sb-121",
+    "name": "Ancient Garden",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "X",
+        "V",
+        "X",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "F",
+        "V",
+        "F",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "P3",
+        "V",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "F",
+        "V",
+        "X",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "S",
+        "X",
+        "V",
+        "F",
+        "X"
+      ],
+      [
+        "X",
+        "V",
+        "X",
+        "P3",
+        "V",
+        "G"
+      ]
+    ],
+    "sun": "north",
+    "optimalMoves": 18,
+    "solution": "ULEUUERREDRQDDREDR"
+  },
+  {
+    "id": "sb-122",
+    "name": "Pale Umbra",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "X",
+        "X",
+        "F",
+        "V",
+        "F",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "P3",
+        "V",
+        "S"
+      ],
+      [
+        "X",
+        "V",
+        "X",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "V",
+        "F",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "P3",
+        "V",
+        "V",
+        "V",
+        "G"
+      ]
+    ],
+    "sun": "south",
+    "optimalMoves": 18,
+    "solution": "ELUQLLQDLEDDREDRRR"
+  },
+  {
+    "id": "sb-123",
+    "name": "Pale Detour",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "X",
+        "X",
+        "V",
+        "X",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "V",
+        "F",
+        "V",
+        "V",
+        "P4",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "P4",
+        "X",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "S",
+        "P3",
+        "V",
+        "F"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "X",
+        "X",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "F",
+        "V",
+        "X",
+        "V",
+        "G",
+        "X"
+      ]
+    ],
+    "sun": "west",
+    "optimalMoves": 17,
+    "solution": "ELELUURRREDERDEDD"
+  },
+  {
+    "id": "sb-124",
+    "name": "Dusty Footpath",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "X",
+        "V",
+        "G",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "V",
+        "X",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "X",
+        "P3",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "V",
+        "V",
+        "P4"
+      ],
+      [
+        "X",
+        "P4",
+        "V",
+        "V",
+        "X",
+        "V"
+      ],
+      [
+        "X",
+        "P5",
+        "V",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "S",
+        "V",
+        "F",
+        "X",
+        "X",
+        "V"
+      ]
+    ],
+    "sun": "east",
+    "optimalMoves": 17,
+    "solution": "QRRQUUREUELLUEUUR"
+  },
+  {
+    "id": "sb-125",
+    "name": "Marble Stair",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "S",
+        "V",
+        "P5",
+        "X",
+        "G",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "V",
+        "P4",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "X",
+        "V",
+        "V"
+      ],
+      [
+        "P5",
+        "X",
+        "V",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "X",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "X",
+        "V",
+        "P4"
+      ]
+    ],
+    "sun": "south",
+    "optimalMoves": 17,
+    "solution": "DQRRQDDQRRRQUUEUL"
+  },
+  {
+    "id": "sb-126",
+    "name": "Buried Watchtower",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "V",
+        "V",
+        "V",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "P4",
+        "V",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "P4",
+        "G",
+        "X",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "P5",
+        "V",
+        "V",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "S",
+        "V",
+        "X",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "south",
+    "optimalMoves": 17,
+    "solution": "EUEUUUELUEURRDERD"
+  },
+  {
+    "id": "sb-127",
+    "name": "Golden Courtyard",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "P5",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "F",
+        "S",
+        "X",
+        "X",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "P4",
+        "V",
+        "F",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "V",
+        "P3",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "X",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "G",
+        "X",
+        "X",
+        "X",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "east",
+    "optimalMoves": 18,
+    "solution": "EUERRRQDDLQDLLQDLD"
+  },
+  {
+    "id": "sb-128",
+    "name": "Distant Ziggurat",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "X",
+        "S",
+        "V",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "P4",
+        "V",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "V",
+        "X",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "P3",
+        "X",
+        "G"
+      ],
+      [
+        "V",
+        "P4",
+        "P4",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "F",
+        "V",
+        "V",
+        "V",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "north",
+    "optimalMoves": 18,
+    "solution": "EDEDDQLDDQRRRUQRRU"
+  },
+  {
+    "id": "sb-129",
+    "name": "Sunken Halo",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "X",
+        "V",
+        "V",
+        "V",
+        "V",
+        "P4",
+        "P4"
+      ],
+      [
+        "F",
+        "V",
+        "V",
+        "V",
+        "X",
+        "P3",
+        "V"
+      ],
+      [
+        "G",
+        "V",
+        "X",
+        "F",
+        "X",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "V",
+        "X",
+        "F",
+        "X",
+        "V",
+        "S"
+      ],
+      [
+        "X",
+        "P4",
+        "X",
+        "V",
+        "V",
+        "V",
+        "V"
+      ]
+    ],
+    "sun": "west",
+    "optimalMoves": 18,
+    "solution": "EDLQLLUUEEUULLEDDL"
+  },
+  {
+    "id": "sb-130",
+    "name": "Stolen Oasis",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "S",
+        "X",
+        "X",
+        "X",
+        "X",
+        "G"
+      ],
+      [
+        "V",
+        "X",
+        "X",
+        "P4",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "X",
+        "X",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "X",
+        "X",
+        "V",
+        "F",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "V",
+        "P4",
+        "P5"
+      ],
+      [
+        "P4",
+        "X",
+        "V",
+        "V",
+        "V",
+        "V"
+      ]
+    ],
+    "sun": "east",
+    "optimalMoves": 18,
+    "solution": "DEDDDQRRRQUREEUURU"
+  },
+  {
+    "id": "sb-131",
+    "name": "Borrowed Dusk",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "P5",
+        "P5",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "F",
+        "V",
+        "P4",
+        "V"
+      ],
+      [
+        "S",
+        "V",
+        "X",
+        "X",
+        "X",
+        "F",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "X",
+        "G",
+        "V",
+        "P5"
+      ],
+      [
+        "V",
+        "X",
+        "X",
+        "X",
+        "X",
+        "V",
+        "X"
+      ]
+    ],
+    "sun": "north",
+    "optimalMoves": 18,
+    "solution": "URERREEURRRDQDLQDL"
+  },
+  {
+    "id": "sb-132",
+    "name": "Humble Monolith",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "X",
+        "V",
+        "X",
+        "X",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "S",
+        "X",
+        "P5",
+        "G",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "P5",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "X",
+        "V",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "V",
+        "X",
+        "V",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "P4",
+        "V",
+        "V",
+        "V",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "P5",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V"
+      ]
+    ],
+    "sun": "north",
+    "optimalMoves": 18,
+    "solution": "ELDEDRDDERREUUUQRU"
+  },
+  {
+    "id": "sb-133",
+    "name": "Secret Mirage",
+    "difficulty": "medium",
+    "grid": [
+      [
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "P5"
+      ],
+      [
+        "V",
+        "P4",
+        "X",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "P3",
+        "X",
+        "V"
+      ],
+      [
+        "G",
+        "X",
+        "V",
+        "X",
+        "X",
+        "V"
+      ],
+      [
+        "X",
+        "V",
+        "P4",
+        "V",
+        "S",
+        "V"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "V",
+        "X",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "X",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "south",
+    "optimalMoves": 18,
+    "solution": "EREUUUQLLQULLQLDDD"
+  },
+  {
+    "id": "sb-014",
+    "name": "Solstice",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "X",
+        "P5",
+        "X",
+        "X",
+        "X",
+        "P5",
+        "X"
+      ],
+      [
+        "S",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "P5"
+      ],
+      [
+        "X",
+        "V",
+        "X",
+        "X",
+        "X",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "W",
+        "X",
+        "G",
+        "X",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "V",
+        "X",
+        "V",
+        "X",
+        "V",
+        "X"
+      ],
+      [
+        "P5",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "P2",
+        "X",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "north",
+    "optimalMoves": 17,
+    "solution": "RERRRRQDDDDQLLQUU"
+  },
+  {
+    "id": "sb-015",
+    "name": "Switchback",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "X",
+        "X",
+        "P5",
+        "X",
+        "X",
+        "X",
+        "P5",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "S",
+        "V",
+        "V",
+        "W",
+        "V",
+        "V",
+        "V",
+        "P6"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "X",
+        "X",
+        "X",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "P6",
+        "X",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "W",
+        "X",
+        "X",
+        "X",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "P6"
+      ],
+      [
+        "X",
+        "X",
+        "G",
+        "X",
+        "X",
+        "X",
+        "P2",
+        "X",
+        "X"
+      ]
+    ],
+    "optimalMoves": 18,
+    "solution": "RQDDQRRRREDDELLLLD"
+  },
+  {
+    "id": "sb-016",
+    "name": "Eclipse",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "P5",
+        "X",
+        "X",
+        "X",
+        "X",
+        "P5",
+        "X"
+      ],
+      [
+        "S",
+        "P4",
+        "V",
+        "V",
+        "V",
+        "V",
+        "X"
+      ],
+      [
+        "V",
+        "X",
+        "G",
+        "X",
+        "X",
+        "V",
+        "X"
+      ],
+      [
+        "V",
+        "X",
+        "X",
+        "X",
+        "X",
+        "V",
+        "X"
+      ],
+      [
+        "V",
+        "X",
+        "X",
+        "X",
+        "X",
+        "V",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "P6"
+      ]
+    ],
+    "sun": "west",
+    "optimalMoves": 21,
+    "solution": "EDDDDRERRRRQUUUUQLLLD"
+  },
+  {
+    "id": "sb-134",
+    "name": "Sunken Stair",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "X",
+        "V",
+        "V",
+        "V",
+        "X",
+        "V",
+        "X"
+      ],
+      [
+        "G",
+        "V",
+        "P3",
+        "V",
+        "V",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "V",
+        "X",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "V",
+        "X",
+        "X",
+        "X",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "P4",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "P5",
+        "S",
+        "V",
+        "V",
+        "P5",
+        "V"
+      ]
+    ],
+    "sun": "east",
+    "optimalMoves": 19,
+    "solution": "RQQRURQUUUELLQULLDL"
+  },
+  {
+    "id": "sb-135",
+    "name": "Rising Threshold",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "G",
+        "X",
+        "X",
+        "X",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "X",
+        "X",
+        "X",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "F",
+        "P4",
+        "V",
+        "X"
+      ],
+      [
+        "P6",
+        "X",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "S",
+        "X",
+        "X",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "F",
+        "F",
+        "F",
+        "V",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "south",
+    "optimalMoves": 19,
+    "solution": "DRREERUUQLUEELLLEUU"
+  },
+  {
+    "id": "sb-136",
+    "name": "Ivory Zenith",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "X",
+        "X",
+        "V",
+        "X",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "X",
+        "X",
+        "P5",
+        "X"
+      ],
+      [
+        "F",
+        "X",
+        "V",
+        "F",
+        "F",
+        "V",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "P4",
+        "X",
+        "X",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "F",
+        "X",
+        "X",
+        "X",
+        "X",
+        "G"
+      ],
+      [
+        "X",
+        "S",
+        "V",
+        "X",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "X",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "X",
+        "X",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "west",
+    "optimalMoves": 20,
+    "solution": "UEEULUURREDRREERDQRD"
+  },
+  {
+    "id": "sb-137",
+    "name": "Last Courtyard",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "X",
+        "V",
+        "X",
+        "X",
+        "X",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "V",
+        "X",
+        "X",
+        "X",
+        "G",
+        "X",
+        "X"
+      ],
+      [
+        "S",
+        "V",
+        "V",
+        "X",
+        "V",
+        "V",
+        "V",
+        "P6"
+      ],
+      [
+        "X",
+        "V",
+        "X",
+        "X",
+        "X",
+        "X",
+        "F",
+        "V"
+      ],
+      [
+        "X",
+        "V",
+        "X",
+        "X",
+        "X",
+        "X",
+        "X",
+        "V"
+      ],
+      [
+        "X",
+        "V",
+        "F",
+        "X",
+        "X",
+        "F",
+        "X",
+        "V"
+      ],
+      [
+        "X",
+        "P6",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V"
+      ]
+    ],
+    "sun": "north",
+    "optimalMoves": 23,
+    "solution": "EREDDDREDRRRRREUUULEULU"
+  },
+  {
+    "id": "sb-138",
+    "name": "Pale Watchtower",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "X",
+        "G",
+        "X",
+        "X",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "V",
+        "X",
+        "V",
+        "V",
+        "F"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "V",
+        "P4",
+        "V"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "P2",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "V",
+        "X",
+        "V",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "V",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "P5",
+        "V",
+        "V",
+        "V",
+        "S"
+      ]
+    ],
+    "sun": "south",
+    "optimalMoves": 20,
+    "solution": "ELEUUUQRUUQLLDQLLEUU"
+  },
+  {
+    "id": "sb-139",
+    "name": "Gilded Dial",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "V",
+        "S",
+        "V",
+        "X",
+        "P5",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "F",
+        "V",
+        "F",
+        "F"
+      ],
+      [
+        "X",
+        "V",
+        "P4",
+        "V",
+        "X",
+        "X",
+        "V"
+      ],
+      [
+        "X",
+        "G",
+        "V",
+        "X",
+        "V",
+        "F",
+        "F"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "F",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "V",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "north",
+    "optimalMoves": 21,
+    "solution": "EREDREERRRQDDLELDLLUL"
+  },
+  {
+    "id": "sb-140",
+    "name": "Copper Detour",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "V",
+        "X",
+        "X",
+        "X",
+        "X",
+        "X",
+        "G"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "V",
+        "X",
+        "X",
+        "V"
+      ],
+      [
+        "V",
+        "P5",
+        "P4",
+        "V",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "P3",
+        "X",
+        "X",
+        "P6"
+      ],
+      [
+        "P4",
+        "V",
+        "V",
+        "V",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "S",
+        "V",
+        "V",
+        "X",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "south",
+    "optimalMoves": 20,
+    "solution": "EUEUELUEURRRDERRRQUU"
+  },
+  {
+    "id": "sb-141",
+    "name": "Sleeping Well",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "X",
+        "P5",
+        "V",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "F",
+        "V",
+        "X",
+        "X",
+        "F"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "X",
+        "X",
+        "F"
+      ],
+      [
+        "X",
+        "V",
+        "X",
+        "S",
+        "F",
+        "F"
+      ],
+      [
+        "X",
+        "V",
+        "X",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "P5",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "G",
+        "X",
+        "X",
+        "X",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "east",
+    "optimalMoves": 22,
+    "solution": "RRUUEEULLLQDLEEDDDDELD"
+  },
+  {
+    "id": "sb-142",
+    "name": "Hidden Passage",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "X",
+        "V",
+        "V",
+        "F",
+        "F",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "P6",
+        "X",
+        "V",
+        "X"
+      ],
+      [
+        "G",
+        "P5",
+        "V",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "V",
+        "X",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "S",
+        "X",
+        "V",
+        "F",
+        "X",
+        "X"
+      ],
+      [
+        "F",
+        "V",
+        "V",
+        "X",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "south",
+    "optimalMoves": 25,
+    "solution": "DEERRUULUURUQRRUULQLLDQLD"
+  },
+  {
+    "id": "sb-143",
+    "name": "Marble Spire",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "X",
+        "X",
+        "P5",
+        "V",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "V",
+        "X",
+        "X",
+        "F"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "V",
+        "X",
+        "X",
+        "F"
+      ],
+      [
+        "G",
+        "X",
+        "V",
+        "F",
+        "X",
+        "X",
+        "S"
+      ],
+      [
+        "F",
+        "X",
+        "V",
+        "V",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "P5",
+        "X",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "east",
+    "optimalMoves": 22,
+    "solution": "UUEEULLLQDDDEELDDELLUU"
+  },
+  {
+    "id": "sb-144",
+    "name": "Tilted Well",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "V",
+        "V",
+        "V",
+        "V",
+        "F",
+        "P5",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "X",
+        "P4",
+        "V",
+        "V",
+        "X"
+      ],
+      [
+        "F",
+        "X",
+        "X",
+        "V",
+        "F",
+        "X",
+        "G"
+      ],
+      [
+        "F",
+        "S",
+        "X",
+        "V",
+        "X",
+        "V",
+        "F"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "V",
+        "X",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "V",
+        "F",
+        "V",
+        "X"
+      ]
+    ],
+    "sun": "west",
+    "optimalMoves": 25,
+    "solution": "LUEEUURRRREEDDELDDDRRUURU"
+  },
+  {
+    "id": "sb-145",
+    "name": "Rising Causeway",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "X",
+        "V",
+        "V",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "P5",
+        "X",
+        "V",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "P4",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "P4",
+        "X",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "G",
+        "V",
+        "V",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "X",
+        "P6",
+        "V",
+        "S",
+        "V"
+      ]
+    ],
+    "sun": "south",
+    "optimalMoves": 21,
+    "solution": "ELEUUUQRUULLQDLQLDQDD"
+  },
+  {
+    "id": "sb-146",
+    "name": "Crooked Zenith",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "F",
+        "V",
+        "V",
+        "X",
+        "X",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "P6",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "P5",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "X",
+        "X",
+        "X",
+        "X",
+        "G"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "X",
+        "X",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "X",
+        "X",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "F",
+        "S",
+        "X",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "south",
+    "optimalMoves": 25,
+    "solution": "LEELUUULUELUUERRDERRRRRDD"
+  },
+  {
+    "id": "sb-147",
+    "name": "Pale Zenith",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "X",
+        "X",
+        "V",
+        "P5",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "F",
+        "V",
+        "F",
+        "V",
+        "F",
+        "X",
+        "S"
+      ],
+      [
+        "V",
+        "P1",
+        "X",
+        "V",
+        "V",
+        "V",
+        "P6"
+      ],
+      [
+        "F",
+        "V",
+        "X",
+        "V",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "G",
+        "X",
+        "V",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "V",
+        "X",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "east",
+    "optimalMoves": 19,
+    "solution": "EUELLDELLEELLQDDQRD"
+  },
+  {
+    "id": "sb-148",
+    "name": "Ancient Terrace",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "P6",
+        "F",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "P4",
+        "P4",
+        "F",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "S",
+        "X",
+        "V",
+        "V",
+        "V",
+        "V",
+        "X",
+        "P5"
+      ],
+      [
+        "X",
+        "G",
+        "V",
+        "V",
+        "X",
+        "X",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "west",
+    "optimalMoves": 19,
+    "solution": "EUERUERRERDEEDLLQDL"
+  },
+  {
+    "id": "sb-149",
+    "name": "Hidden Ziggurat",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "F",
+        "V",
+        "V",
+        "V",
+        "V",
+        "X",
+        "V",
+        "P6"
+      ],
+      [
+        "X",
+        "F",
+        "X",
+        "V",
+        "X",
+        "X",
+        "G",
+        "V"
+      ],
+      [
+        "X",
+        "F",
+        "X",
+        "V",
+        "X",
+        "X",
+        "X",
+        "V"
+      ],
+      [
+        "X",
+        "S",
+        "X",
+        "V",
+        "X",
+        "X",
+        "X",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "V",
+        "X",
+        "X",
+        "X",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "V",
+        "F",
+        "X",
+        "X",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "P6",
+        "V",
+        "V",
+        "V",
+        "V"
+      ]
+    ],
+    "sun": "west",
+    "optimalMoves": 26,
+    "solution": "UUEEURREDDDDDREDRRREUUUUUL"
+  },
+  {
+    "id": "sb-150",
+    "name": "Hollow Equinox",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "V",
+        "V",
+        "G",
+        "P6",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "X",
+        "X",
+        "P5",
+        "V",
+        "X"
+      ],
+      [
+        "V",
+        "X",
+        "V",
+        "V",
+        "F",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "P3",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "X",
+        "V",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "X",
+        "F",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "P5",
+        "X",
+        "P4",
+        "V",
+        "S",
+        "V"
+      ]
+    ],
+    "sun": "south",
+    "optimalMoves": 19,
+    "solution": "ELEULEEUUQLLEUUQURR"
+  },
+  {
+    "id": "sb-151",
+    "name": "Patient Procession",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "P5",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "X",
+        "V",
+        "X",
+        "F"
+      ],
+      [
+        "S",
+        "X",
+        "X",
+        "X",
+        "F",
+        "V",
+        "X",
+        "G"
+      ],
+      [
+        "F",
+        "X",
+        "X",
+        "X",
+        "V",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "F",
+        "X",
+        "X",
+        "X",
+        "V",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "P5",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "west",
+    "optimalMoves": 23,
+    "solution": "DDEEDRRRRQUUUEERUUERRDD"
+  },
+  {
+    "id": "sb-152",
+    "name": "Pale Courtyard",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "V",
+        "F",
+        "F",
+        "F",
+        "S",
+        "V"
+      ],
+      [
+        "V",
+        "X",
+        "X",
+        "X",
+        "X",
+        "V"
+      ],
+      [
+        "V",
+        "X",
+        "X",
+        "X",
+        "X",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "V",
+        "X",
+        "P5"
+      ],
+      [
+        "V",
+        "X",
+        "X",
+        "F",
+        "X",
+        "G"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "F",
+        "X",
+        "V"
+      ],
+      [
+        "P6",
+        "X",
+        "X",
+        "V",
+        "V",
+        "V"
+      ]
+    ],
+    "sun": "north",
+    "optimalMoves": 23,
+    "solution": "LLLEELDDDQRRRDDEEDRREUU"
+  },
+  {
+    "id": "sb-153",
+    "name": "Narrow Watchtower",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "S",
+        "V",
+        "P5",
+        "V",
+        "V",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "P4",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "F",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "P3",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "P4",
+        "V",
+        "V",
+        "P3",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "X",
+        "X",
+        "G"
+      ]
+    ],
+    "sun": "north",
+    "optimalMoves": 19,
+    "solution": "ERDEDDQRQUREERDERDD"
+  },
+  {
+    "id": "sb-154",
+    "name": "Waning Halo",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "X",
+        "X",
+        "P3",
+        "V",
+        "V",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "G",
+        "V",
+        "X",
+        "V",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "X",
+        "P3",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "S",
+        "V",
+        "P3",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "V",
+        "F",
+        "P5",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "V",
+        "X",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "west",
+    "optimalMoves": 20,
+    "solution": "EREDRREEUURQUUELLQDL"
+  },
+  {
+    "id": "sb-155",
+    "name": "Golden Garden",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "X",
+        "X",
+        "V",
+        "X",
+        "X",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "G",
+        "V",
+        "V",
+        "V",
+        "V",
+        "X",
+        "V",
+        "P5"
+      ],
+      [
+        "V",
+        "P5",
+        "X",
+        "V",
+        "F",
+        "V",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "X",
+        "X",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "P6",
+        "P4",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "X",
+        "F",
+        "X",
+        "X",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "P6",
+        "V"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "X",
+        "X",
+        "X",
+        "X",
+        "S"
+      ]
+    ],
+    "sun": "west",
+    "optimalMoves": 20,
+    "solution": "UEUUQLQUUELLEEULLELL"
+  },
+  {
+    "id": "sb-156",
+    "name": "Twin Mirage",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "P6",
+        "V",
+        "V",
+        "G",
+        "X",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "P3",
+        "S",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "X",
+        "V",
+        "F",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "P3",
+        "V",
+        "V",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "F",
+        "X",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "V",
+        "X",
+        "X",
+        "X",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "south",
+    "optimalMoves": 21,
+    "solution": "DEELDQLDELLUUUEREUERR"
+  },
+  {
+    "id": "sb-157",
+    "name": "Tilted Mirage",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "P6",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "F",
+        "X",
+        "X",
+        "G",
+        "X"
+      ],
+      [
+        "V",
+        "X",
+        "X",
+        "X",
+        "X",
+        "V"
+      ],
+      [
+        "V",
+        "X",
+        "X",
+        "S",
+        "F",
+        "V"
+      ],
+      [
+        "V",
+        "X",
+        "X",
+        "X",
+        "X",
+        "V"
+      ],
+      [
+        "V",
+        "X",
+        "X",
+        "X",
+        "X",
+        "V"
+      ],
+      [
+        "V",
+        "F",
+        "X",
+        "X",
+        "F",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "P5"
+      ]
+    ],
+    "sun": "north",
+    "optimalMoves": 28,
+    "solution": "REERDDDLQDLLLUQLUUUUURQURRRD"
+  },
+  {
+    "id": "sb-158",
+    "name": "Wandering Procession",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "X",
+        "V",
+        "X",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "V",
+        "V",
+        "P5"
+      ],
+      [
+        "X",
+        "V",
+        "X",
+        "V",
+        "F",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "X",
+        "P3",
+        "V",
+        "X"
+      ],
+      [
+        "G",
+        "P4",
+        "V",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "X",
+        "V"
+      ],
+      [
+        "X",
+        "P6",
+        "V",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "X",
+        "S"
+      ]
+    ],
+    "sun": "south",
+    "optimalMoves": 21,
+    "solution": "EUEUUQLUUEEULLLEDDQLD"
+  },
+  {
+    "id": "sb-159",
+    "name": "Crooked Monolith",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "G",
+        "X",
+        "X",
+        "X",
+        "X",
+        "V"
+      ],
+      [
+        "V",
+        "F",
+        "X",
+        "X",
+        "X",
+        "V"
+      ],
+      [
+        "P5",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "X",
+        "X",
+        "X",
+        "X",
+        "V"
+      ],
+      [
+        "V",
+        "F",
+        "S",
+        "X",
+        "X",
+        "V"
+      ],
+      [
+        "V",
+        "X",
+        "X",
+        "X",
+        "F",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "P6"
+      ],
+      [
+        "V",
+        "X",
+        "X",
+        "X",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "south",
+    "optimalMoves": 26,
+    "solution": "LEELDDERRRRUERUUUELLLLUQLU"
+  },
+  {
+    "id": "sb-160",
+    "name": "Golden Umbra",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "X",
+        "V",
+        "X",
+        "S",
+        "F",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "X",
+        "V",
+        "V",
+        "P6"
+      ],
+      [
+        "V",
+        "P5",
+        "V",
+        "V",
+        "X",
+        "F",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "P2",
+        "V",
+        "V",
+        "X",
+        "V"
+      ],
+      [
+        "V",
+        "P5",
+        "X",
+        "X",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "G",
+        "V",
+        "X",
+        "X",
+        "X",
+        "X",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "X",
+        "X",
+        "V"
+      ]
+    ],
+    "sun": "west",
+    "optimalMoves": 26,
+    "solution": "REEDRDQRDDQLLULULQULQLDDDD"
+  },
+  {
+    "id": "sb-161",
+    "name": "Quiet Obelisk",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "X",
+        "V",
+        "V",
+        "X",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "X",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "S",
+        "X",
+        "V",
+        "P5",
+        "G"
+      ],
+      [
+        "X",
+        "V",
+        "P4",
+        "X",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "F",
+        "V",
+        "V",
+        "X",
+        "X",
+        "V",
+        "X"
+      ],
+      [
+        "V",
+        "P5",
+        "V",
+        "V",
+        "V",
+        "V",
+        "X"
+      ],
+      [
+        "F",
+        "V",
+        "V",
+        "X",
+        "X",
+        "V",
+        "X"
+      ]
+    ],
+    "sun": "north",
+    "optimalMoves": 23,
+    "solution": "ELDEDLQDDQRRUQRRREUUQRU"
+  },
+  {
+    "id": "sb-162",
+    "name": "Scarlet Ledge",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "V",
+        "G",
+        "P4",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "F",
+        "X",
+        "V",
+        "F",
+        "X",
+        "V"
+      ],
+      [
+        "F",
+        "X",
+        "V",
+        "X",
+        "X",
+        "V"
+      ],
+      [
+        "F",
+        "X",
+        "V",
+        "X",
+        "F",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "X",
+        "V",
+        "P5"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "F",
+        "S"
+      ]
+    ],
+    "sun": "west",
+    "optimalMoves": 27,
+    "solution": "LEEUUERUUUELLDELDDDELLUUUUR"
+  },
+  {
+    "id": "sb-163",
+    "name": "Winding Mirage",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "P3",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "P5",
+        "X",
+        "V",
+        "V",
+        "V",
+        "S"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "V",
+        "V",
+        "X",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "P5",
+        "V",
+        "V",
+        "X",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "F",
+        "V",
+        "X",
+        "X",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "X",
+        "X",
+        "X",
+        "V",
+        "X"
+      ],
+      [
+        "G",
+        "V",
+        "V",
+        "P4",
+        "X",
+        "X",
+        "P5",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "V",
+        "X",
+        "X",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "east",
+    "optimalMoves": 20,
+    "solution": "ELELLEDDQLQDLEEDDELL"
+  },
+  {
+    "id": "sb-164",
+    "name": "Fading Courtyard",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "F",
+        "S",
+        "X",
+        "X",
+        "X",
+        "V"
+      ],
+      [
+        "F",
+        "X",
+        "X",
+        "X",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "X",
+        "V",
+        "V",
+        "V",
+        "P5"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "X",
+        "V",
+        "P5"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "V",
+        "F"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "V",
+        "P4",
+        "V"
+      ],
+      [
+        "G",
+        "X",
+        "X",
+        "F",
+        "V",
+        "V"
+      ]
+    ],
+    "sun": "west",
+    "optimalMoves": 27,
+    "solution": "LDEEDDRRURRDEDREDEDLLEULLLD"
+  },
+  {
+    "id": "sb-165",
+    "name": "Waning Threshold",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "X",
+        "X",
+        "V",
+        "X",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "G",
+        "X",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "V",
+        "P5",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "P5",
+        "P4",
+        "F",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "V",
+        "X",
+        "X",
+        "X",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "X",
+        "V",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "X",
+        "V",
+        "F",
+        "X"
+      ],
+      [
+        "S",
+        "V",
+        "V",
+        "V",
+        "V",
+        "P6",
+        "X"
+      ]
+    ],
+    "sun": "west",
+    "optimalMoves": 21,
+    "solution": "ERRERRQUREEUUUELLEEUU"
+  },
+  {
+    "id": "sb-166",
+    "name": "Hidden Procession",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "P5",
+        "V",
+        "V",
+        "G",
+        "X",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "X",
+        "X",
+        "V",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "X",
+        "X",
+        "V",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "F",
+        "X",
+        "X",
+        "V",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "P5",
+        "F",
+        "V",
+        "V",
+        "S",
+        "V",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "V",
+        "P4",
+        "X",
+        "V",
+        "V"
+      ]
+    ],
+    "sun": "east",
+    "optimalMoves": 22,
+    "solution": "ELELLEEDLLUQUREEUUUERR"
+  },
+  {
+    "id": "sb-167",
+    "name": "Crooked Ledge",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "P4"
+      ],
+      [
+        "V",
+        "P4",
+        "V",
+        "X",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "X",
+        "X",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "P3",
+        "V",
+        "P4",
+        "G"
+      ],
+      [
+        "P4",
+        "V",
+        "V",
+        "V",
+        "X",
+        "V"
+      ],
+      [
+        "V",
+        "S",
+        "V",
+        "X",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "south",
+    "optimalMoves": 22,
+    "solution": "EUEUELEUUURRQRREDEREDD"
+  },
+  {
+    "id": "sb-168",
+    "name": "Quiet Monolith",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "G",
+        "V",
+        "V",
+        "P5",
+        "V",
+        "V",
+        "X"
+      ],
+      [
+        "P4",
+        "F",
+        "V",
+        "V",
+        "V",
+        "X",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "P3",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "V",
+        "V",
+        "X",
+        "V"
+      ],
+      [
+        "S",
+        "X",
+        "X",
+        "V",
+        "F",
+        "X",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "V",
+        "P5",
+        "X",
+        "P6"
+      ]
+    ],
+    "sun": "west",
+    "optimalMoves": 22,
+    "solution": "EDERRRQUREEUUULELLEEUL"
+  },
+  {
+    "id": "sb-169",
+    "name": "Rising Garden",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "X",
+        "V",
+        "V",
+        "F",
+        "S",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "X",
+        "X",
+        "X",
+        "P6",
+        "V"
+      ],
+      [
+        "V",
+        "P4",
+        "V",
+        "X",
+        "X",
+        "X",
+        "X",
+        "G"
+      ],
+      [
+        "V",
+        "V",
+        "P5",
+        "X",
+        "X",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "X",
+        "X",
+        "X",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "P5",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "X",
+        "X",
+        "X",
+        "V",
+        "X"
+      ]
+    ],
+    "sun": "north",
+    "optimalMoves": 26,
+    "solution": "LEELDLQLDDRQDRDQRRRREUUQRU"
+  },
+  {
+    "id": "sb-170",
+    "name": "Sleeping Dawn",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "V",
+        "X",
+        "X",
+        "X",
+        "X",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "G",
+        "X",
+        "X",
+        "V",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "X",
+        "X",
+        "X",
+        "V",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "F",
+        "X",
+        "P4",
+        "S",
+        "V",
+        "X"
+      ],
+      [
+        "P6",
+        "V",
+        "V",
+        "X",
+        "V",
+        "V",
+        "V",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "F",
+        "V",
+        "V",
+        "P4",
+        "V",
+        "V"
+      ]
+    ],
+    "sun": "east",
+    "optimalMoves": 21,
+    "solution": "EDELEDELLEEUUEELLEUUR"
+  },
+  {
+    "id": "sb-171",
+    "name": "Tilted Stair",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "X",
+        "X",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "X",
+        "X",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "P5",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "V",
+        "V",
+        "F",
+        "P5",
+        "V"
+      ],
+      [
+        "X",
+        "V",
+        "X",
+        "F",
+        "X",
+        "X",
+        "V",
+        "F"
+      ],
+      [
+        "X",
+        "P5",
+        "V",
+        "V",
+        "X",
+        "V",
+        "V",
+        "X"
+      ],
+      [
+        "G",
+        "V",
+        "V",
+        "X",
+        "X",
+        "X",
+        "S",
+        "X"
+      ]
+    ],
+    "sun": "south",
+    "optimalMoves": 24,
+    "solution": "EUEURQUULLDEELLDEEDLEDLL"
+  },
+  {
+    "id": "sb-172",
+    "name": "Ashen Well",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "S",
+        "F",
+        "V",
+        "F",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "V",
+        "P4",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "X",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "G",
+        "V",
+        "X",
+        "V",
+        "F"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "V",
+        "P4",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "F",
+        "V",
+        "F"
+      ]
+    ],
+    "sun": "north",
+    "optimalMoves": 25,
+    "solution": "REERREDRQDDDREDDELLEULQUL"
+  },
+  {
+    "id": "sb-173",
+    "name": "Hidden Footpath",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "S",
+        "F",
+        "V",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "X",
+        "X",
+        "V"
+      ],
+      [
+        "G",
+        "X",
+        "V",
+        "F",
+        "X",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "P4",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "F",
+        "V",
+        "X",
+        "X",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "X",
+        "F",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "P5"
+      ]
+    ],
+    "sun": "north",
+    "optimalMoves": 28,
+    "solution": "REERDDDREDRRQDDLQDLLQUULEULU"
+  },
+  {
+    "id": "sb-174",
+    "name": "Broken Monolith",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "S",
+        "V",
+        "P4",
+        "X",
+        "X",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "X",
+        "X",
+        "G",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "X",
+        "V",
+        "P5",
+        "V"
+      ],
+      [
+        "V",
+        "P5",
+        "P4",
+        "V",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "F",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "P4"
+      ]
+    ],
+    "sun": "north",
+    "optimalMoves": 24,
+    "solution": "EREDDQLDDQRRERRRQUQRUQUL"
+  },
+  {
+    "id": "sb-175",
+    "name": "Burning Sanctum",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "P6",
+        "V",
+        "F",
+        "V",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "X",
+        "X",
+        "V",
+        "V",
+        "P6"
+      ],
+      [
+        "S",
+        "X",
+        "X",
+        "X",
+        "X",
+        "F",
+        "X"
+      ],
+      [
+        "V",
+        "P5",
+        "X",
+        "X",
+        "P4",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "F",
+        "X",
+        "X",
+        "X",
+        "X",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "X",
+        "X",
+        "P5",
+        "X",
+        "G"
+      ]
+    ],
+    "sun": "west",
+    "optimalMoves": 22,
+    "solution": "EUEREURERRQDQRDEEDREDD"
+  },
+  {
+    "id": "sb-176",
+    "name": "Golden Spire",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "X",
+        "X",
+        "X",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "P4",
+        "V",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "X",
+        "P5",
+        "G"
+      ],
+      [
+        "X",
+        "V",
+        "X",
+        "V",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "F",
+        "V",
+        "F",
+        "V",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "P4",
+        "P5",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "V",
+        "S",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "X",
+        "V",
+        "X"
+      ]
+    ],
+    "sun": "south",
+    "optimalMoves": 22,
+    "solution": "EUEULEELLEEUUEREURRERD"
+  },
+  {
+    "id": "sb-177",
+    "name": "Twin Equinox",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "X",
+        "X",
+        "V",
+        "S",
+        "X",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "V",
+        "P4",
+        "V",
+        "V",
+        "V",
+        "V",
+        "X"
+      ],
+      [
+        "G",
+        "V",
+        "V",
+        "X",
+        "F",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "V",
+        "X",
+        "V",
+        "V",
+        "V",
+        "X",
+        "P6"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "P3",
+        "F",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "P4",
+        "V",
+        "V",
+        "V",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "V",
+        "X",
+        "X",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "east",
+    "optimalMoves": 22,
+    "solution": "EDERDEEDDEEDLLEUELUEUL"
+  },
+  {
+    "id": "sb-178",
+    "name": "Copper Passage",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "V",
+        "V",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "F",
+        "V",
+        "V",
+        "V",
+        "P4",
+        "X"
+      ],
+      [
+        "P6",
+        "V",
+        "V",
+        "V",
+        "X",
+        "V",
+        "V",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "F",
+        "X",
+        "P4",
+        "P5",
+        "V",
+        "V"
+      ],
+      [
+        "S",
+        "X",
+        "X",
+        "X",
+        "X",
+        "P4",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "X",
+        "G",
+        "V",
+        "X"
+      ]
+    ],
+    "sun": "west",
+    "optimalMoves": 23,
+    "solution": "EUERREEUUEERRREDERDDEDL"
+  },
+  {
+    "id": "sb-179",
+    "name": "Scarlet Well",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "V",
+        "X",
+        "X",
+        "X",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "F",
+        "V",
+        "V",
+        "V",
+        "P5",
+        "X"
+      ],
+      [
+        "P5",
+        "V",
+        "X",
+        "V",
+        "V",
+        "V",
+        "X"
+      ],
+      [
+        "P5",
+        "V",
+        "V",
+        "P3",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "F",
+        "X",
+        "X",
+        "X",
+        "V",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "P4",
+        "X",
+        "G",
+        "X"
+      ],
+      [
+        "S",
+        "X",
+        "X",
+        "X",
+        "X",
+        "V",
+        "X"
+      ]
+    ],
+    "sun": "west",
+    "optimalMoves": 23,
+    "solution": "EUERUEEUUUEERREDERRDEDD"
+  },
+  {
+    "id": "sb-180",
+    "name": "Weathered Vault",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "X",
+        "X",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "P5",
+        "V",
+        "V",
+        "G",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "V",
+        "V",
+        "V",
+        "P4",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "V",
+        "X",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "P6",
+        "X",
+        "V",
+        "V",
+        "P3",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "V",
+        "F",
+        "V",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "V",
+        "V",
+        "P3",
+        "V",
+        "S"
+      ]
+    ],
+    "sun": "south",
+    "optimalMoves": 23,
+    "solution": "ELEUUQLQDLEELUUUEREUERR"
+  },
+  {
+    "id": "sb-181",
+    "name": "Twin Crossing",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "G",
+        "V",
+        "F",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "P5",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "F",
+        "X",
+        "X"
+      ],
+      [
+        "F",
+        "V",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "X",
+        "X",
+        "X",
+        "S"
+      ],
+      [
+        "F",
+        "V",
+        "X",
+        "X",
+        "F"
+      ],
+      [
+        "P4",
+        "V",
+        "V",
+        "V",
+        "V"
+      ]
+    ],
+    "sun": "east",
+    "optimalMoves": 25,
+    "solution": "DEEDLLLEULEEUUEERURQUUQLL"
+  },
+  {
+    "id": "sb-182",
+    "name": "Ashen Dawn",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "X",
+        "X",
+        "X",
+        "V",
+        "V",
+        "V",
+        "V",
+        "P4"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "V",
+        "P3",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "F",
+        "X",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "P4",
+        "V",
+        "X",
+        "V",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "V",
+        "F",
+        "V",
+        "P6",
+        "G"
+      ],
+      [
+        "X",
+        "S",
+        "X",
+        "X",
+        "X",
+        "X",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "west",
+    "optimalMoves": 24,
+    "solution": "EUERRREEUUEEUURREDEREDDD"
+  },
+  {
+    "id": "sb-183",
+    "name": "Burning Footpath",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "P5",
+        "X",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "P5",
+        "V",
+        "V",
+        "V",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "X",
+        "V",
+        "X",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "X",
+        "V",
+        "X",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "P6",
+        "V",
+        "V",
+        "V",
+        "X",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "X",
+        "V",
+        "X",
+        "X",
+        "G"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "F",
+        "X",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "S",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "P6",
+        "X"
+      ]
+    ],
+    "sun": "west",
+    "optimalMoves": 27,
+    "solution": "ERERRUQLUUQRREUUUQRRQDDDERD"
+  },
+  {
+    "id": "sb-184",
+    "name": "Restless Ruin",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "X",
+        "X",
+        "V",
+        "V",
+        "S",
+        "V",
+        "P4"
+      ],
+      [
+        "X",
+        "P5",
+        "X",
+        "V",
+        "X",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "V",
+        "X",
+        "X",
+        "V",
+        "X",
+        "V"
+      ],
+      [
+        "X",
+        "V",
+        "F",
+        "V",
+        "V",
+        "F",
+        "V"
+      ],
+      [
+        "X",
+        "V",
+        "X",
+        "X",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "V",
+        "P4",
+        "V",
+        "X"
+      ],
+      [
+        "V",
+        "X",
+        "V",
+        "P3",
+        "X",
+        "P6",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "G",
+        "X",
+        "X",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "north",
+    "optimalMoves": 24,
+    "solution": "EREDEREDDLEELLLEELDDERDD"
+  },
+  {
+    "id": "sb-185",
+    "name": "Burning Detour",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "P6",
+        "X"
+      ],
+      [
+        "V",
+        "X",
+        "X",
+        "V",
+        "V",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "G",
+        "X",
+        "X",
+        "X",
+        "V",
+        "X",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "X",
+        "S",
+        "P4",
+        "V",
+        "V",
+        "X",
+        "V"
+      ],
+      [
+        "P6",
+        "V",
+        "V",
+        "V",
+        "P4",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "V",
+        "V",
+        "V",
+        "V",
+        "P3"
+      ]
+    ],
+    "sun": "north",
+    "optimalMoves": 27,
+    "solution": "EDRQDRERRQUQLULQUUULQLLLEDD"
+  },
+  {
+    "id": "sb-186",
+    "name": "Dusty Terrace",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "F",
+        "V",
+        "V",
+        "V",
+        "X",
+        "X",
+        "X",
+        "G"
+      ],
+      [
+        "S",
+        "P3",
+        "X",
+        "V",
+        "X",
+        "X",
+        "X",
+        "V"
+      ],
+      [
+        "X",
+        "V",
+        "F",
+        "V",
+        "X",
+        "X",
+        "X",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "P5",
+        "X",
+        "X",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "F",
+        "P5"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "P5",
+        "X",
+        "X",
+        "V",
+        "V"
+      ]
+    ],
+    "sun": "north",
+    "optimalMoves": 28,
+    "solution": "UEERRRDDLEELDDRERRRREEURQUUU"
+  },
+  {
+    "id": "sb-187",
+    "name": "Leaning Zenith",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "X",
+        "V",
+        "X",
+        "X",
+        "V",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "V",
+        "V",
+        "P5",
+        "X"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "X",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "X",
+        "F",
+        "V",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "P4",
+        "X",
+        "X",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "X",
+        "P5",
+        "X",
+        "G"
+      ],
+      [
+        "X",
+        "P6",
+        "V",
+        "S",
+        "V",
+        "V",
+        "X"
+      ]
+    ],
+    "sun": "south",
+    "optimalMoves": 25,
+    "solution": "ELEUELUEUUURQRREDDEERDQRD"
+  },
+  {
+    "id": "sb-188",
+    "name": "Borrowed Dial",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "F",
+        "V",
+        "F",
+        "P3"
+      ],
+      [
+        "V",
+        "P6",
+        "X",
+        "V",
+        "V",
+        "X",
+        "V",
+        "V"
+      ],
+      [
+        "G",
+        "V",
+        "F",
+        "V",
+        "X",
+        "X",
+        "X",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "P4",
+        "X",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "V",
+        "X",
+        "X",
+        "X",
+        "X",
+        "X",
+        "S"
+      ],
+      [
+        "X",
+        "V",
+        "X",
+        "X",
+        "X",
+        "X",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "south",
+    "optimalMoves": 23,
+    "solution": "EUEUUQLUEELLEEDLQDLEELL"
+  },
+  {
+    "id": "sb-189",
+    "name": "Patient Causeway",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "X",
+        "V",
+        "S",
+        "V",
+        "X",
+        "V",
+        "P5",
+        "X"
+      ],
+      [
+        "F",
+        "V",
+        "X",
+        "X",
+        "X",
+        "V",
+        "F",
+        "X"
+      ],
+      [
+        "V",
+        "P4",
+        "V",
+        "F",
+        "V",
+        "V",
+        "V",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "V",
+        "X",
+        "P5",
+        "V",
+        "V"
+      ],
+      [
+        "F",
+        "V",
+        "X",
+        "X",
+        "X",
+        "X",
+        "X",
+        "G"
+      ],
+      [
+        "X",
+        "V",
+        "X",
+        "X",
+        "X",
+        "X",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "north",
+    "optimalMoves": 26,
+    "solution": "ELEDLQDDRRRUEERRQUREEDDQRD"
+  },
+  {
+    "id": "sb-190",
+    "name": "Humble Courtyard",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "X",
+        "V",
+        "X",
+        "X",
+        "V",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "V",
+        "V",
+        "P4",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "X",
+        "P3",
+        "V",
+        "V",
+        "S"
+      ],
+      [
+        "X",
+        "V",
+        "X",
+        "X",
+        "X",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "V",
+        "P4",
+        "X",
+        "V"
+      ],
+      [
+        "X",
+        "P5",
+        "V",
+        "V",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "X",
+        "V",
+        "F",
+        "V",
+        "G",
+        "V",
+        "P5"
+      ]
+    ],
+    "sun": "north",
+    "optimalMoves": 25,
+    "solution": "LQLQULQLLDEDDQRRQDQLDEERR"
+  },
+  {
+    "id": "sb-191",
+    "name": "Rising Spire",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "X",
+        "X",
+        "X",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "P4",
+        "V",
+        "V",
+        "V",
+        "P4"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "P3",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "X",
+        "X",
+        "G",
+        "X",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "P3",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "P5",
+        "V",
+        "S",
+        "X",
+        "X",
+        "V"
+      ]
+    ],
+    "sun": "south",
+    "optimalMoves": 26,
+    "solution": "ELEUELEUUQRRUREERDREDDQLLU"
+  },
+  {
+    "id": "sb-192",
+    "name": "Burning Dial",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "X",
+        "V",
+        "F",
+        "G",
+        "X"
+      ],
+      [
+        "F",
+        "V",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "P4",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "F",
+        "V",
+        "F",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "V",
+        "X",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "V",
+        "F"
+      ],
+      [
+        "S",
+        "V",
+        "V",
+        "P3",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "F",
+        "V",
+        "F"
+      ]
+    ],
+    "sun": "west",
+    "optimalMoves": 28,
+    "solution": "ERERDQRRQUUQLUULEELLEUUERURR"
+  },
+  {
+    "id": "sb-193",
+    "name": "Amber Plinth",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "P6",
+        "V",
+        "V",
+        "V",
+        "G",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "X",
+        "V",
+        "X",
+        "P5"
+      ],
+      [
+        "V",
+        "P4",
+        "V",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "X",
+        "V",
+        "X",
+        "X",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "F",
+        "X",
+        "X",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "P5",
+        "V",
+        "S",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "X",
+        "X",
+        "V"
+      ]
+    ],
+    "sun": "south",
+    "optimalMoves": 28,
+    "solution": "EREUUUQLLLQDDEELLUUUEREURERR"
+  },
+  {
+    "id": "sb-194",
+    "name": "Silent Spire",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "P4"
+      ],
+      [
+        "G",
+        "X",
+        "X",
+        "X",
+        "V",
+        "V"
+      ],
+      [
+        "P5",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "X",
+        "P4",
+        "V"
+      ],
+      [
+        "V",
+        "P4",
+        "V",
+        "V",
+        "S",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "P4"
+      ]
+    ],
+    "sun": "west",
+    "optimalMoves": 28,
+    "solution": "EDELLLQLUUEREUERRRQUUQLLLELD"
+  },
+  {
+    "id": "sb-195",
+    "name": "Amber Footpath",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "V",
+        "X",
+        "X",
+        "X",
+        "V",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "P5",
+        "V",
+        "V"
+      ],
+      [
+        "P6",
+        "V",
+        "V",
+        "X",
+        "V",
+        "V",
+        "V",
+        "X"
+      ],
+      [
+        "V",
+        "P2",
+        "F",
+        "X",
+        "V",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "P3",
+        "P4",
+        "V",
+        "V",
+        "G"
+      ],
+      [
+        "S",
+        "X",
+        "X",
+        "X",
+        "X",
+        "V",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "west",
+    "optimalMoves": 26,
+    "solution": "EURERUEEULQUQRRREDEREDDQRR"
+  },
+  {
+    "id": "sb-196",
+    "name": "Narrow Meridian",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "P6",
+        "V",
+        "V",
+        "V",
+        "F",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "X",
+        "V",
+        "P5"
+      ],
+      [
+        "V",
+        "S",
+        "X",
+        "X",
+        "F",
+        "X"
+      ],
+      [
+        "P4",
+        "P3",
+        "V",
+        "V",
+        "V",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "F",
+        "X",
+        "P5"
+      ],
+      [
+        "V",
+        "X",
+        "X",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "X",
+        "X",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "G",
+        "X",
+        "X",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "north",
+    "optimalMoves": 27,
+    "solution": "EUEUERRREEDDEEDLDEELLLQDDDR"
+  },
+  {
+    "id": "sb-197",
+    "name": "Waning Obelisk",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "P4",
+        "V",
+        "V",
+        "S",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "X",
+        "P5",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "X",
+        "V",
+        "X",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "X",
+        "X",
+        "G",
+        "X",
+        "X",
+        "X"
+      ],
+      [
+        "V",
+        "X",
+        "P4",
+        "V",
+        "V",
+        "V",
+        "P6"
+      ],
+      [
+        "V",
+        "F",
+        "V",
+        "X",
+        "V",
+        "X",
+        "X"
+      ],
+      [
+        "P4",
+        "X",
+        "V",
+        "V",
+        "V",
+        "X",
+        "X"
+      ]
+    ],
+    "sun": "west",
+    "optimalMoves": 27,
+    "solution": "LQDQLLQDDDEEDREERDQRREUUELU"
+  },
+  {
+    "id": "sb-198",
+    "name": "Copper Colonnade",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "X",
+        "X",
+        "X",
+        "X",
+        "G",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "X",
+        "X",
+        "P4",
+        "V"
+      ],
+      [
+        "P6",
+        "F",
+        "V",
+        "F",
+        "X",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "X",
+        "V",
+        "V",
+        "V",
+        "P6"
+      ],
+      [
+        "V",
+        "X",
+        "S",
+        "X",
+        "X",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "F",
+        "F",
+        "X",
+        "X",
+        "X",
+        "V"
+      ]
+    ],
+    "sun": "south",
+    "optimalMoves": 28,
+    "solution": "DLEELUUERUEERREEDRRQUQRUQULL"
+  },
+  {
+    "id": "sb-199",
+    "name": "Golden Detour",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "V",
+        "G",
+        "V",
+        "V",
+        "P6",
+        "X",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "V",
+        "X",
+        "P5",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "F",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "P2",
+        "X",
+        "V",
+        "V",
+        "P3"
+      ],
+      [
+        "X",
+        "X",
+        "V",
+        "X",
+        "X",
+        "V",
+        "F"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "V",
+        "V",
+        "P4",
+        "V"
+      ],
+      [
+        "X",
+        "X",
+        "S",
+        "X",
+        "V",
+        "V",
+        "V"
+      ]
+    ],
+    "sun": "west",
+    "optimalMoves": 27,
+    "solution": "EUERRQDRRUUEELUQLQULEELUQUL"
+  },
+  {
+    "id": "sb-200",
+    "name": "Dusty Passage",
+    "difficulty": "hard",
+    "grid": [
+      [
+        "V",
+        "S",
+        "V",
+        "P6",
+        "X",
+        "X",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "P5",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "X"
+      ],
+      [
+        "X",
+        "X",
+        "X",
+        "V",
+        "V",
+        "X",
+        "P4",
+        "X"
+      ],
+      [
+        "X",
+        "V",
+        "X",
+        "X",
+        "F",
+        "X",
+        "V",
+        "V"
+      ],
+      [
+        "V",
+        "V",
+        "P5",
+        "X",
+        "V",
+        "V",
+        "V",
+        "V"
+      ],
+      [
+        "X",
+        "V",
+        "V",
+        "X",
+        "X",
+        "X",
+        "V",
+        "X"
+      ],
+      [
+        "G",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "V",
+        "P4"
+      ]
+    ],
+    "sun": "north",
+    "optimalMoves": 27,
+    "solution": "EREDEREDERDEEDRREDDELLLQLLL"
+  }
+]

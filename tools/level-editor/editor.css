@@ -1,0 +1,29 @@
+:root { color-scheme: dark; }
+body { margin: 0; font: 14px/1.4 system-ui, sans-serif; background: #0b1020; color: #f8fafc; }
+.editor { display: grid; grid-template-columns: 260px 1fr 340px; gap: 14px; padding: 14px; min-height: 100vh; box-sizing: border-box; }
+.panel { background: #151d35; border: 1px solid rgba(255,255,255,.08); border-radius: 12px; padding: 12px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.panel h2 { margin: 0 0 4px; font-size: 1rem; color: #a6b1cc; text-transform: uppercase; letter-spacing: .08em; }
+label { display: flex; flex-direction: column; gap: 4px; font-size: .8rem; color: #a6b1cc; }
+input, select, textarea, button { font: inherit; color: inherit; background: #0b1020; border: 1px solid rgba(255,255,255,.15); border-radius: 8px; padding: 6px 8px; }
+textarea { min-height: 220px; font-family: ui-monospace, monospace; font-size: .78rem; resize: vertical; }
+button { cursor: pointer; background: rgba(255,255,255,.08); }
+button:hover { background: rgba(255,255,255,.14); }
+button.primary { background: #22d3ee; color: #061018; border-color: transparent; font-weight: 600; }
+.row { display: flex; gap: 8px; flex-wrap: wrap; }
+.row > * { flex: 1; }
+.palette { display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px; }
+.palette button { display: flex; align-items: center; gap: 8px; justify-content: flex-start; }
+.palette button.is-active { outline: 2px solid #22d3ee; }
+.swatch { width: 16px; height: 16px; border-radius: 4px; border: 1px solid rgba(255,255,255,.3); display: inline-block; }
+.grid { display: grid; gap: 3px; user-select: none; align-self: start; justify-self: center; margin-top: 10px; }
+.cell { width: 44px; height: 44px; border-radius: 6px; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: .9rem; border: 1px solid rgba(255,255,255,.1); cursor: crosshair; color: #fff; text-shadow: 0 1px 2px rgba(0,0,0,.8); }
+.cell.is-start { outline: 2px solid #34d399; }
+.cell.is-goal { outline: 2px solid #fbbf24; }
+.status { font-family: ui-monospace, monospace; font-size: .78rem; white-space: pre-wrap; background: #0b1020; border-radius: 8px; padding: 8px; min-height: 80px; }
+.drafts { display: flex; flex-direction: column; gap: 4px; max-height: 180px; overflow: auto; }
+.drafts button { text-align: left; }
+.is-hidden { display: none !important; }
+.playtest { position: fixed; inset: 0; background: #0b1020; z-index: 100; }
+#playtest-host { position: absolute; inset: 0; }
+#playtest-close { position: absolute; top: 12px; left: 50%; transform: translateX(-50%); z-index: 200; }
+.hint { color: #6f7a99; font-size: .75rem; }
