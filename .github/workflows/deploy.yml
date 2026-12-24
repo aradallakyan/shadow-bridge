@@ -23,9 +23,11 @@ jobs:
           node-version: 20
       - run: npm install
       - run: npm run build
+      - name: Check dist folder
+        run: ls -la dist
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: ./dist/web
+          path: ./dist
       - id: deployment
         uses: actions/deploy-pages@v4
